@@ -44,24 +44,11 @@ Last dose two days prior to the operation.
 Restart day 3 or later.
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Patients taking WARFARIN for chronic atrial fibrillation
+Patients taking WARFARIN: perioperative bridging decisions
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Bridging AFTER the operation only if:
-1. CHADS-VASC2 score 7+
-2. CHADS-VASC 5-6 and low risk of bleeding
+Do not routinely bridge warfarin for atrial fibrillation. For mechanical valves or other very high thromboembolic risk, agree on and document an individualized plan with the prescribing clinician, cardiology, or anticoagulation service. Consider valve type and position, recent stroke or systemic embolism, bleeding risk, and renal function. If bridging is chosen, specify the agent, dose, and stop/restart times; resume postoperative therapeutic anticoagulation only when adequate hemostasis permits.
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Patients taking WARFARIN for MECHANICAL VALVES
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-Bridging BEFORE the operation:
-1. Last dose of warfarin 6 DAYS before the operation.
-2. No warfarin, no bridging days 5 and 4 prior to the operation.
-3. Bridging with therapeutic subcutaneous enoxaparin or heparin days 3 and 2 prior to the operation.
-4. No anticoagulation for 24+ hours prior to the operation.
-
-Bridging AFTER the operation:
-1. Restart warfarin at home dose on post-operative day 2 if no concern for surgical bleeding.
-2. Prophylaxis-dose subcutaneous enoxaparin or heparin starting day 2, then transition to:
-3. Therapeutic-dose subcutaneous enoxaparin or heparin day 3.
+References:
+https://journal.chestnet.org/article/S0012-3692%2822%2901359-9/abstract
+https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2024/09/23/04/15/2024-aha-acc-perioperative-guideline-gl
