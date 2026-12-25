@@ -85,13 +85,16 @@ Show ^Text ^
 
 Show ^ Text ^---------------------------------------------------------------------------------------------------------------------
 Show ^ Heading  ^ 17___] SGLT2-I and GLP-1 agonist  medication plan
-Show ^ Text ^DO NOT TAKE these weekly medications ONE WEEK before surgery: ^Indent = 5 
+Show ^ Heading ^GLP-1 medications before surgery
+Show ^ Text ^Most patients can continue GLP-1 medications before surgery. Follow the individualized plan from your anesthesia and surgical teams. Tell them if you recently started treatment or increased your dose, have nausea, vomiting, abdominal pain or constipation, or have another condition that slows stomach emptying. For higher-risk patients, the team may recommend a liquid-only diet for 24 hours, additional anesthesia precautions, or postponement. Do not change your medication without discussing the plan with your care team. ^Indent = 5
+Show ^Hyperlink ^ ASA guidance on GLP-1 medications before surgery | https://madeforthismoment.asahq.org/preparing-for-surgery/risks/drugs-diabetes-weight-loss/
+Show ^ Text ^GLP-1 medications covered by the individualized plan: ^Indent = 5 
 Show ^Text ^Trulicity:  ^Indent = 5
 Show ^IsOnRx ^Dulaglutide  ^Indent = 5
 Show ^Text ^Mounjaro:  ^Indent = 5    
 Show ^IsOnRx ^Tirzepatide  ^Indent = 5
 
-Show ^ Text ^DO NOT TAKE ONE WEEK before surgery if taken weekly vs. ONE DAY before if taken daily: ^Indent = 5                    
+Show ^ Text ^Additional GLP-1 medications covered by the individualized plan: ^Indent = 5                    
 Show ^Text ^Byetta (weekly) vs. Bydureon bcise (daily):  ^Indent = 5
 Show ^IsOnRx ^Exenatide  ^Indent = 5    
 Show ^Text ^Ozempic (weekly) vs. Rybelsus (daily):  ^Indent = 5
@@ -109,7 +112,7 @@ Show ^IsOnRx ^Bexaglifoxin    ^Indent = 5
 Show ^Text ^Steglatro: ^indent = 5 
 Show ^IsOnRx ^Ertugliflozin ^Indent = 5
                                 
-Show ^ Text ^DO NOT TAKE these daily medications on the DAY OF surgery: ^Indent = 5 
+Show ^ Text ^Additional daily GLP-1 medications covered by the individualized plan: ^Indent = 5 
 Show ^Text ^Victoza / Saxenda: ^indent = 5 
 Show ^IsOnRx ^Liraglutide  ^Indent = 5  
 Show ^Text ^Adlyxin:  ^Indent = 5
