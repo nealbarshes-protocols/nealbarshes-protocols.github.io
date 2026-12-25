@@ -17,7 +17,6 @@ Order:
 4. brain natriuretic peptide (BNP)
 5. chest x-ray: if general anesthesia or any respiratory symptoms or signs
 6. 12-lead EKG
-7. d
 EKG for MI: ST depressions or elevations.
 EKG for PE: tachycardia; inverted T waves in V2-V4 (right heart strain pattern); ST depressions; RBBB pattern.
 
@@ -26,7 +25,7 @@ EKG for PE: tachycardia; inverted T waves in V2-V4 (right heart strain pattern);
 
 
 ### hyperkalemia
-Order EKG and look for: peaked T waves, esp. V2 (sometimes higher than QRS). Increased PR interval (0.2s, or one big box. Widened QRS, leading to sine-wave and asystole. 
+Order EKG and look for: peaked T waves, esp. V2 (sometimes higher than QRS). Increased PR interval (0.2 s, or one big box). Widened QRS, leading to sine-wave and asystole. 
 
 
 
@@ -49,7 +48,7 @@ Look at the wound if >48 hours since surgery
 Order procalcitonin, urinalysis and CBC with differential for next lab draw.
 CXR if operation done under general anesthesia or any respiratory symptoms.
 
-### urinary retention: no urine output x6+ hours or 
+### urinary retention: no urine output x6+ hours
 
 
 
