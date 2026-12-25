@@ -38,7 +38,7 @@ Considerations:
 
 ### Medications
 1. T6-9 epidural analgesia  
-2. the [team's multimodal pain regimen](https://github.com/nealbarshes/nealbarshes.github.io/blob/main/Team/Protocols_AllPatients/07_PostOpOrders_AllPatients/index.md#debakey-vascular-multimodal-pain-regimen)  
+2. the [team's multimodal pain regimen](https://nealbarshes-protocols.github.io/Protocols/Protocols_AllPatients/07_PostOpOrders_AllPatients/#debakey-vascular-multimodal-pain-regimen)  
 3. Glycemic control, applicable for BOTH diabetic and non-diabetic patient
 4. Sliding scale to maintain glucose level < 180mg/dL
 5. VTE Prophylaxis
@@ -49,7 +49,7 @@ Considerations:
 1. CBC, BMP, PT/PTT/INR immediately post-op  
 
 ## POD1 (additional orders):  
-1. Continued SICU vs tranfer to 5A: Decision made in pm, pending patient status  
+1. Continued SICU vs transfer to 5A: Decision made in pm, pending patient status  
 2. Laboratory evaluation: CBC and BMP in AM of POD #2
 3. Epidural management per anesthesia protocol
 4. Activity: Out of bed by 9am, ambulate TID

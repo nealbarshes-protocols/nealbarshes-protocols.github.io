@@ -13,8 +13,8 @@ NOTE: All of these should be seen by the senior resident. The on-call staff surg
 Order: 
 1. complete blood count (CBC) with differential: look for anemia
 2. basic metabolic profile (BMP)
-3. procalcintonin
-4. brain naturetic peptide (BNP)
+3. procalcitonin
+4. brain natriuretic peptide (BNP)
 5. chest x-ray: if general anesthesia or any respiratory symptoms or signs
 6. 12-lead EKG
 7. d
@@ -66,7 +66,7 @@ Consult cardiology or vascular medicine consult if:
 #### Anemia (hemoglobin <11%):
 Discuss RBC transfusion with staff surgeon.
 
-Consider IV iron if trasferrin saturation (TSAT) <15% (more predictive of benefits of IV iron than serum ferritin); TSAT <20%, or ferritin >100 mcg/L.
+Consider IV iron if transferrin saturation (TSAT) <15% (more predictive of benefits of IV iron than serum ferritin); TSAT <20%, or ferritin >100 mcg/L.
 
 
 

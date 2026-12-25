@@ -7,7 +7,7 @@ nav_order: 7
 
 ## Weekly Conference Schedule
 
-This is weekly schedule of conferences with an educational ±service component:
+This is the weekly schedule of conferences with an educational ±service component:
 
 Day | Time | Conference | Participants
 ------------ | ------------- | ------------- | ------------- |

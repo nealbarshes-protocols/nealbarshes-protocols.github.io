@@ -65,7 +65,7 @@ Neurological:
 {FLD:CHECK [X/0]}NEW focal neurological deficit
 
 Respiratory:
-{FLD:CHECK [X/0]}Not obviously dyspneic or tachynpeic
+{FLD:CHECK [X/0]}Not obviously dyspneic or tachypneic
 {FLD:CHECK [X/0]}Tachypneic and/or dyspneic
 
 Abdominal exam:
@@ -229,7 +229,7 @@ Creatinine and BUN:
 |LR CREATININE 1M NULL|
 |LR UREA NITROGEN 1M NULL|
 
-Brain naturetic peptide (BNP):
+Brain natriuretic peptide (BNP):
 |LR BNP 6M NULL|
 
 Other electrolytes/minerals from serum biochemistry:

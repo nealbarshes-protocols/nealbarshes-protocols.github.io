@@ -1,6 +1,6 @@
 The most efficient way to start orders is to select all home medications that will be continued on the "Orders" tab, then go to "Action" --> Copy to New Order. Select only home meds that should continue inpatient (ask seniors for help). Do NOT discontinue clopidogrel or ticagrelor before reviewing initial indication (esp. recent drug-eluting coronary stents).
 
-The rest of the orders described here go by columns in the "Vascular Surgery Orders" ordering dialogue (under "Orders" --> "Surgery Orders"" --> "Vascular Surgery").
+The rest of the orders described here go by columns in the "Vascular Surgery Orders" ordering dialogue (under "Orders" --> "Surgery Orders" --> "Vascular Surgery").
 
 
 
@@ -54,7 +54,7 @@ Text order: "Up to chair with assistance for at least three hours daily."
 >2. Complete blood count (CBC) with or without differential
 >3. PT/INR and PTT.
 >4. Type & screen.
->5. Brain naturetic peptide (BNP) for patients with ejection fraction <40%.
+>5. Brain natriuretic peptide (BNP) for patients with ejection fraction <40%.
 >6. If post-op from operation >3 hours, fluids >1L, EBL>300, or any RBC transfusion: add troponins, hs-cTNT and EKG.
 >7. If admitted with concern for infection: add procalcitonin, c-reactive protein (CRP), MRSA nasal swab and/or baseline urinalysis.
 >8. If admitted from SNF or nursing home: add MRSA nasal swab, urinalysis and stool C. difficile toxin assay
@@ -69,7 +69,7 @@ Chest x-ray only if jugular or subclavian central venous catheter placed in the 
 12-lead EKG on ALL patients.
 
 ### I = IV fluids
-Based on patients situation; generally, saline lock if eating, no sepsis or bleeding.
+Based on the patient's situation; generally, saline lock if eating, no sepsis or bleeding.
 
 ### S = Specialist consults
 None by default.

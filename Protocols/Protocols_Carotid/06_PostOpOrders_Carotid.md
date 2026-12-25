@@ -1,4 +1,4 @@
-First, start by select all outpatient medications in the Active, then "Copy to New Order".
+First, start by selecting all outpatient medications in the Active, then "Copy to New Order".
 Note: this will restart all **outpatient/home antihypertensive medications**. Only exception to restarting home antihypertensive medications would be patients who have required vasopressors after unclamping to maintain systolic blood pressure >100 mmHg. 
 
 Admit: Admit to 5A

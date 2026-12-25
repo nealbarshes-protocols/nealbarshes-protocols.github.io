@@ -16,7 +16,7 @@ NO "BRIDGING" BEFORE THE OPERATION.
 NO "BRIDGING" AFTER THE OPERATION, only prophylaxis-dose enoxaparin or heparin for DVT prevention starting ______.
 
 Restart prior DOAC dosing day 3 or after.
-Reduce dose of apixiban from 5mg to 2.5mg if serum creatinine >1.5 and EITHER: 
+Reduce dose of apixaban from 5mg to 2.5mg if serum creatinine >1.5 and EITHER: 
 (1) age >80 years; or
 (2) weight <60kg / 133 lbs.
 

@@ -135,7 +135,7 @@ Show ^ Text ^
 
 Show ^ Text ^1. Staph aureus pattern (35%)
 Show ^ Text ^2. CONS Pattern (20%)             
-Show ^ Text ^3. pattern C (6%): "KEEPs" = 2+ of Klebsiella, Enterococcus faecalis, Enterobacter, Eschericia coli, Proteus, and/or alpha-hemolytic Streptococcus
+Show ^ Text ^3. pattern C (6%): "KEEPs" = 2+ of Klebsiella, Enterococcus faecalis, Enterobacter, Escherichia coli, Proteus, and/or alpha-hemolytic Streptococcus
 Show ^ Text ^3. pattern C does NOT have Bacteroides or Corynebacterium
 Show ^ Text ^Anemia Syndrome: Polymicrobial with beta-hemolytic Streptococcus 
                            

@@ -39,18 +39,18 @@ All remaining inpatients, presented by each service's intern or medical student,
 
 One sentence to concisely summarize who the patient is: age/gender, the primary reason for hospitalization, and where in the hospital course he/she is.
 
-_In general, summative like an Axios news headline, not narrative like a Tolstoy novels_. 
+_In general, summative like an Axios news headline, not narrative like a Tolstoy novel_. 
 
 Example of a good, concise, plain-language summative first sentence that clearly states basic need-to-know information: "Mr. Smith is a 78 year-old man who had an elective EVAR for a 5.8cm infrarenal aneurysm two days ago."
 
-Example of a cluttered, abbreviation-heavy narrative-type first sentence that has wholly-unnecessary details that obscures the primary reason for hospitalization: "Mr. Smith is a 78 year-old man with hypertension, hyperlipedemia, uncontrolled diabetes, A1c of 7.8, CHF, COPD, GERD, OSA, appendicitis s/p appendectomy, former smoker, an Aquarius, fourth among five children, who presented on 7/11 for EVAR."  
+Example of a cluttered, abbreviation-heavy narrative-type first sentence that has wholly-unnecessary details that obscure the primary reason for hospitalization: "Mr. Smith is a 78 year-old man with hypertension, hyperlipidemia, uncontrolled diabetes, A1c of 7.8, CHF, COPD, GERD, OSA, appendicitis s/p appendectomy, former smoker, an Aquarius, fourth among five children, who presented on 7/11 for EVAR."  
 
 
 #### 2. Numbered problem list
  
 A numbered list of ACTIVE problems should follow this. Clearly state:
 1. The **problem**, stated clearly.
-2. The **cause**, or at least what is suspected to be the cause, for problems. If unclear, list differential diagnosis and data (ex. labs, imaging findings) that supports the lead cause in the differential.  Cite data as support of statements, not as pointless recitation.  
+2. The **cause**, or at least what is suspected to be the cause, for problems. If unclear, list differential diagnosis and data (e.g., labs, imaging findings) that support the lead cause in the differential.  Cite data as support of statements, not as pointless recitation.  
 3. The **plan** for managing the problem
 
 **"Active"** means new or requiring more than expected management and impacting a patient's recovery or hospitalization in some way. 

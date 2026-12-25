@@ -4,7 +4,7 @@
 
 3. Pain is expected after an amputation. Some pain is due to the incision and swelling after surgery, which usually resolves with time while healing. Phantom pain, or the sensation of the amputated foot still being there, can also occur. You have been prescribed pain medication, please take per the instructions on the label. If you continue experiencing severe pain or phantom pain after several weeks, please let your doctor know at your clinic visit to discuss options for managing this.
 
-4. For patients with a below-knee amputation, it is important to continue using your knee immobilizer brace while laying in bed. This will prevent your leg from becoming frozen in a bent position at the knee (developing a contracture). Preventing contracture is important to maximize your ability to walk with a prosthetic once you have healed.
+4. For patients with a below-knee amputation, it is important to continue using your knee immobilizer brace while lying in bed. This will prevent your leg from becoming frozen in a bent position at the knee (developing a contracture). Preventing contracture is important to maximize your ability to walk with a prosthetic once you have healed.
 
 5. It is important to avoid falling after your amputation. Physical and occupational therapy will work with you to learn ways to walk around with a walker and transfer in and out of your bed/chair safely.
 

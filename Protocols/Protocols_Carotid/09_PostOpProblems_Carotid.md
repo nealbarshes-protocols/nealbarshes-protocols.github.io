@@ -5,7 +5,7 @@ IMMEDIATELY examine patient, eval. airway
  ==> call rapid response/code blue FIRST if unstable
  ==> otherwise discuss findings with staff, senior 
 
-Sit patient up in med. 
+Sit patient up in bed. 
 Add telemetry with continuous O2 monitoring.
 Hold prophylactic dose Lovenox or heparin (though continue aspirin).
 Change diet to NPO.

@@ -11,7 +11,7 @@ PHYSICAL ACTIVITY:
     STANDING/MOBILITY
       As tolerated
     BATHING
-        : Leave dressing in place for an additional 24 hours (one day). After removed,
+        : Leave dressing in place for an additional 24 hours (one day). After it is removed,
         ok to shower with incision open (uncovered). Do NOT submerge left
         arm in water for two weeks.
     SEXUAL ACTIVITY/SEXUAL INTERCOURSE
@@ -73,7 +73,7 @@ even inside your home.
 Be Sweet to Your Feet... Forever!
 
 After your foot sore has healed, continue to
-care of your feet to avoid foot infections and
+take care of your feet to avoid foot infections and
 amputations:
 - Check your feet every day for cuts,
 blisters, red spots, swelling, and sore

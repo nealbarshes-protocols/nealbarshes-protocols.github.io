@@ -6,7 +6,7 @@ This protocol describes a procedure that is typically clinic-based: clean (not s
 2. stockinette
 3. lap sponges x5
 4. Varithena container
-5. Varithena container top (disposible)
+5. Varithena container top (disposable)
 6. Slip-tip syringes
 7. 22-25 gauge butterflies x5/case (from pre-op holding or SACC)
 8. Sonosite ultrasound with 12 MHz ("hockey stick") probe.
@@ -39,7 +39,7 @@ This protocol describes a procedure that is typically clinic-based: clean (not s
 
 ## Post-operative Care
 1. acetaminophen (Tylenol) 500mg PO q6 hours.
-2. diphenhydramine (Benadryle) 25mg q3 hours for itching or redness at injection sites. 
+2. diphenhydramine (Benadryl) 25mg q3 hours for itching or redness at injection sites. 
 
 If cellulitis: cephalexin, Augmentin; doxycycline or moxifloxacin if PCN allergy.
 

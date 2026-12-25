@@ -91,7 +91,7 @@ Show ^IsOnRx ^Dulaglutide  ^Indent = 5
 Show ^Text ^Mounjaro:  ^Indent = 5    
 Show ^IsOnRx ^Tirzepatide  ^Indent = 5
 
-Show ^ Text ^DO NOT TAKE ONE WEEK before to surgery if taken weekly vs. ONE DAY before if taken daily: ^Indent = 5                    
+Show ^ Text ^DO NOT TAKE ONE WEEK before surgery if taken weekly vs. ONE DAY before if taken daily: ^Indent = 5                    
 Show ^Text ^Byetta (weekly) vs. Bydureon bcise (daily):  ^Indent = 5
 Show ^IsOnRx ^Exenatide  ^Indent = 5    
 Show ^Text ^Ozempic (weekly) vs. Rybelsus (daily):  ^Indent = 5

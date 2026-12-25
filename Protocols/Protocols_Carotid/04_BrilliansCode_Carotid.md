@@ -1,6 +1,6 @@
 Show ^ Title ^ Vascular Surgery Chart Review   
 
-Show ^Text ^Note: This is bottom-up chart review, intended to a complement top-down problem-focused scripts(ex. limb salvage script) by identifying health problems that are: (1) not yet identified by the provider; and (2) potentially-relevant to vascular health outcomes.
+Show ^Text ^Note: This is bottom-up chart review, intended to complement top-down problem-focused scripts (e.g., limb salvage script) by identifying health problems that are: (1) not yet identified by the provider; and (2) potentially relevant to vascular health outcomes.
 
 Show ^Text ^
 Show ^ Heading ^ Age   

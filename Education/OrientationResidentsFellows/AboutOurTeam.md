@@ -4,23 +4,23 @@ nav_exclude: true
 
 Our vascular surgery rotation began as part of the Baylor College of Medicine peripheral vascular surgery training program initiated by Dr. Michael E. DeBakey in the 1980s[{1}](https://books.google.com/books/about/The_History_of_Surgery_in_Houston.html?id=vuKJNgAACAAJ) and expanded to become the busiest VA vascular surgery service in the United States.
 
-We are proud to serve a **diverse patient population**: 55% of our limb salvage population comprised of people categorized as Black or Hispanic[{2}](https://pubmed.ncbi.nlm.nih.gov/36759932/), and many travel here from throughout southeast Texas and Louisiana.  
+We are proud to serve a **diverse patient population**: 55% of our limb salvage population is comprised of people categorized as Black or Hispanic[{2}](https://pubmed.ncbi.nlm.nih.gov/36759932/), and many travel here from throughout southeast Texas and Louisiana.  
 
 ![team logo](https://nealbarshes-protocols.github.io/assets/VAvascularTeamLogo_07_400px.png)
 
 
 ## Our team is recognized for _outstanding clinical outcomes_.
 
-For the past decade, our vascular surgery team has had observed-to-expected (O:E) ratios for perioperative mortality and morbidity that are well below 1.0. These often reaching statistically-significant margins below 1.0 (i.e. that our team is a "low outlier" for perioperative complications; example mortality O:E of 0.38 for our vascular surgery team in spring 2026). 
+For the past decade, our vascular surgery team has had observed-to-expected (O:E) ratios for perioperative mortality and morbidity that are well below 1.0. These often reach statistically-significant margins below 1.0 (i.e. that our team is a "low outlier" for perioperative complications; example mortality O:E of 0.38 for our vascular surgery team in spring 2026). 
 
 Multidisciplinary efforts led by our team have led to a [3x reduction in the leg amputation incidence rate among diabetic Veterans](https://pmc.ncbi.nlm.nih.gov/articles/PMC11745363/).
 
-<blockquote style="border: 2px solid ##f6ff7a; font-style: normal; padding: 15px; font-size:18px; background-color: ##fdffde;">
+<blockquote style="border: 2px solid #f6ff7a; font-style: normal; padding: 15px; font-size:18px; background-color: #fdffde;">
 These clinical achievements have occurred through <b>consistency</b>, <b>communication</b>, being <b>proactive</b> rather than reactive, and pursuing <b>continuous improvement</b>.</blockquote>
 
 The clinical protocols and workflows contained on these webpages will help ensure **consistency**. We are fond of **communication** that is direct, succinct and accurate. Team-wide communication occurs in our [team morning report](https://nealbarshes-protocols.github.io/Education/MorningReport.html), Mondays and Thursdays at 0745am. 
 
-Our team excels in being  **proactive** in identifying and course correcting initial complications or other deviations from the post-op recovery "flight path". We are not a "wait and see" kind of team, and we thereby minimize ["failure to rescue"](https://pubmed.ncbi.nlm.nih.gov/26616276/) (case fatality ratees once a serious complication occurs).
+Our team excels in being  **proactive** in identifying and course correcting initial complications or other deviations from the post-op recovery "flight path". We are not a "wait and see" kind of team, and we thereby minimize ["failure to rescue"](https://pubmed.ncbi.nlm.nih.gov/26616276/) (case fatality rates once a serious complication occurs).
 
 In addition to morning report, **continuous improvement** is developed at Morbidity and Mortality / "Patient Safety Investigation" conferences. Hospital systems issues should be reported using the Veterans Healthcare Administration's [“Joint Patient Safety Reporting” (JPSR)](https://ias.csd.disa.mil/amserver/RUI/?realm=/pki&goto=https%3A%2F%2Fpatientsafety.csd.disa.mil%3A443%2F). 
 
@@ -35,7 +35,7 @@ Specifically, through hospital-wide recognition for high (92+%) trust ratings fr
 
 All our faculty are dedicated to surgical education. Our staff surgeons have been recognized with multiple teaching awards from Baylor College of Medicine and have held educational leadership positions within the College. We are all committed to helping you grow, especially through **high-quality feedback**:
 
-<blockquote style="border: 2px solid ##f6ff7a; font-style: normal; padding: 15px; font-size:16px; background-color: ##fdffde;">
+<blockquote style="border: 2px solid #f6ff7a; font-style: normal; padding: 15px; font-size:16px; background-color: #fdffde;">
 "The acquisition of skills requires a regular environment, and adequate opportunity to practice, and <b>rapid and unequivocal feedback about the correctness of thoughts and actions</b>. When these conditions are fulfilled, skill eventually develops, and the intuitive judgments and choices that quickly come to mind will mostly be accurate.” Daniel Kahneman, <i>Thinking Fast and Slow</i></blockquote>
 
 
@@ -45,11 +45,11 @@ All our faculty are dedicated to surgical education. Our staff surgeons have bee
 
 >**Feedback**: PGY-1 interns had long work hours, too many clinical responsibilities, and no operative experience
    
-**Change implemented**: As of February 2021 we have transitioned from the “mega-team” model to the “junior attending” model. This structure the clinical decision making done by the staff surgeon and senior trainee taking ownership for the patient (accountability) while minimizing cross-coverage for non-urgent issues during business hours by persons not immediately involved on the patient’s care (“disintermediation").  This structure also provides more individualized teaching opportunities for senior and junior trainees. We encourage interns to go to the operating room with their assigned team. 
+**Change implemented**: As of February 2021 we have transitioned from the “mega-team” model to the “junior attending” model. This structure supports clinical decision making by the staff surgeon and senior trainee taking ownership for the patient (accountability) while minimizing cross-coverage for non-urgent issues during business hours by persons not immediately involved in the patient’s care (“disintermediation").  This structure also provides more individualized teaching opportunities for senior and junior trainees. We encourage interns to go to the operating room with their assigned team. 
 
 >**Feedback**: Too few computers and workspaces for the team.
 
-**Change implemented**: As of August 2023, our team has had a workroom with seven cubicles, each with a desktop computers. 
+**Change implemented**: As of August 2023, our team has had a workroom with seven cubicles, each with a desktop computer. 
 
 >**Feedback**: Parking spots are unavailable when returning from BCM conferences. 
 

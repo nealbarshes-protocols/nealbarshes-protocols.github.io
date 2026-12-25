@@ -31,6 +31,6 @@ DC instructions:
     1. Shower in 48 hours and pat incisions dry. Do not submerge in water for 2 weeks. Keep dry 
     2. Minocycline 100 mg q12h for 5 days 
     3. Do not drive for 2 weeks or while taking pain medications 
-    4. take over the counter stool softners if you are taking pain medications 
+    4. take over the counter stool softeners if you are taking pain medications 
     5. Inspect the incision for signs of infection, such as excessive redness or drainage
 

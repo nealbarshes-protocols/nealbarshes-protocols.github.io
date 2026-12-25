@@ -111,7 +111,7 @@ Creatinine and BUN:
 |LR CREATININE 1M NULL|
 |LR UREA NITROGEN 1M NULL|
 
-Brain naturetic peptide (BNP):
+Brain natriuretic peptide (BNP):
 |LR BNP 6M NULL|
 
 Other electrolytes/minerals from serum biochemistry:
