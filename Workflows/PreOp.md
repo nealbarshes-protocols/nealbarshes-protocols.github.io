@@ -75,7 +75,7 @@ Select –Imaging Contrast Sensitivity/ Allergy
 
 #### Pre-hydration before contrast for advanced CKD:
 This applies to patients that have an estimated GFR of 30 mL/min or lower:
-Pre-admission for normal saline, vitamin C 1gm PO BID.
+Pre-admission for normal saline.
 
 
 ### Our team's color coding on ORC:
