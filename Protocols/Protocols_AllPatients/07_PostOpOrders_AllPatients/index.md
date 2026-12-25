@@ -90,7 +90,7 @@ From the "Pain Medication Orders order set":
 >4. Morphine 4mg IV q3 hours PRN "pain (level 4+), fourth line -- only after acetaminophen, tramadol AND codeine have been given".
 
 Additional medications for pain:  
->5. Gabapentin tab 300mg (--> up to 1200mg if already on home dose) PO q8hr thereafter. If eGFR <30mL/min, 200 mg PO once daily (--> max dose 700 mg once daily).  
+>5. Gabapentin tab 300mg (--> up to 1200mg if already on home dose) PO q8hr thereafter. Adjust gabapentin using creatinine clearance (CrCl) and [Table 1 in the FDA-hosted prescribing information, section 2.5, page 4](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/1129s060%3B20235s080%3B20882s061lbl.pdf#page=4). Use twice-daily dosing for CrCl 30–59 mL/min and once-daily dosing for CrCl 15–29 mL/min, with the table's lower dose limits at CrCl 15. For CrCl <15 mL/min or hemodialysis, confirm the maintenance dose and any post-dialysis supplement with pharmacy before ordering. Reassess renal dosing before continuing a home dose.
 >6. Lidocaine 5% topical patches (up to three) x12 hours on adjacent and proximal to surgical site, then 12 hours off.  
 >7. Docusate 100 mg / sennosides 8.6mg (combination pill) PO BID.  
 >8. Bisacodyl suppository 10 mg rectally daily PRN no bowel movement in 24h, first line.  
