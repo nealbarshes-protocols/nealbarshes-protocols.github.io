@@ -12,15 +12,15 @@ PHYSICAL ACTIVITY:
     WEIGHT BEARING
       As tolerated
     LIFTING
-        : no lifting more than 5 pounds with left arm for one week.
+        : no lifting more than 5 pounds with the arm that had surgery for one week.
     WALKING
       As tolerated
     STANDING/MOBILITY
       As tolerated
     BATHING
         : Leave dressing in place for 48 hours (two days). After it is removed,
-        ok to shower with incision open (uncovered). Do NOT submerge left
-        arm in water for two weeks.
+        ok to shower with incision open (uncovered). Do NOT submerge the arm
+        that had surgery in water for two weeks.
     SEXUAL ACTIVITY/SEXUAL INTERCOURSE
       As tolerated
     DRIVING (MOTOR VEHICLE OR OPERATE MACHINERY)
