@@ -85,7 +85,7 @@ Hint: Back out from the "Vascular Surgery" order set <-- Surgery orders <-- then
 
 From the "Pain Medication Orders order set":
 >1. Acetaminophen 500 milligrams PO q6h scheduled x 48 hours, then PRN "pain (pain score level 4+)".
->2. Tramadol 50mg PO q3h PRN "pain (level 4+), second line -- only after acetaminophen has been given". For eGFR <30 mL/min, 50 mg PO every 6 hours. Contraindications: history of seizures, monoamine oxidase inhibitor (MAOI) use, or selective serotonin reuptake inhibitor (SSRI) use.
+>2. Tramadol 50 mg PO every 6 hours PRN "pain (level 4+), second line -- only after acetaminophen has been given". For CrCl <30 mL/min, 50 mg PO every 12 hours; maximum 200 mg/day. Contraindications: history of seizures, monoamine oxidase inhibitor (MAOI) use, or selective serotonin reuptake inhibitor (SSRI) use.
 >3. Codeine 30mg tablet (i.e. without acetaminophen) q6h PRN "pain (level 4+), third line -- only after acetaminophen AND tramadol have been given".
 >4. Morphine 4mg IV q3 hours PRN "pain (level 4+), fourth line -- only after acetaminophen, tramadol AND codeine have been given".
 
