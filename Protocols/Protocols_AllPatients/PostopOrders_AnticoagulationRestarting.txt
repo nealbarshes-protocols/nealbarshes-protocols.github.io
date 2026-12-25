@@ -16,9 +16,12 @@ NO "BRIDGING" BEFORE THE OPERATION.
 NO "BRIDGING" AFTER THE OPERATION, only prophylaxis-dose enoxaparin or heparin for DVT prevention starting ______.
 
 Restart prior DOAC dosing day 3 or after.
-Reduce dose of apixaban from 5mg to 2.5mg if serum creatinine >1.5 and EITHER: 
-(1) age >80 years; or
-(2) weight <60kg / 133 lbs.
+For nonvalvular atrial fibrillation, the usual apixaban dose is 5 mg by mouth twice daily. Use 2.5 mg twice daily when at least TWO of the following apply:
+(1) age >=80 years;
+(2) body weight <=60 kg; or
+(3) serum creatinine >=1.5 mg/dL.
+This age/weight/creatinine rule does not apply to DVT/PE treatment; use the indication-specific regimen in the FDA prescribing information:
+https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/202155s042lbl.pdf#page=4
 
 Note on restarting prior therapeutic DOAC in patients who should be started on second antiplatelet agents (ex. clopidogrel) following stent placement: would recommend limiting second antiplatelet agent to 30-90 days.
 
