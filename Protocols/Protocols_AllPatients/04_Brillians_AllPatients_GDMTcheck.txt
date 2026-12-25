@@ -89,7 +89,7 @@ Show ^II ^_CT ANGIO NECK  ^Count=1
 Show ^II ^Carotid          
 
 Show ^ Text ^
-Show ^Text ^Risk Factors: 2% if none, 67% if four [Jacobowitz GR, et al, J Vasc Surg 2003; 38:705]
+Show ^Text ^Carotid disease risk factors
 Show ^ Text ^
 Show ^ Text ^ 1. Tobacco use
 {Tobacco use}
