@@ -68,7 +68,7 @@ Select Surgery Orders.
 Select –Imaging Contrast Sensitivity/ Allergy  
 “Click here --- to order Prednisone and Benadryl”. This will auto populate:
 1. Prednisone 50 mg PO 13 hours before contrast dose.
-2. Prednisone 50 mg at 6 hours before contrast dose.
+2. Prednisone 50 mg at 7 hours before contrast dose.
 3. Prednisone 50 mg 1 hour before contrast dose.
 4. Plus Benadryl 50 mg PO (outpatients) or IV (inpatients) one hour before contrast dose.
 
