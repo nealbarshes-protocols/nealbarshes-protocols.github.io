@@ -4,7 +4,7 @@ nav_exclude: true
 
 
 ## Preoperative Considerations
-1. Hold any anti-platelet other than aspirin 7 days prior to surgery; hold warfarin 5 days prior, DOACs 2 days prior
+1. Hold any anti-platelet other than aspirin 7 days prior to surgery; hold warfarin 5 days prior. For DOAC interruption and resumption, use the [drug-, renal-function-, and bleeding-risk-specific timing reference](../Protocols_AllPatients/PreOp_DOACTiming.html). If epidural or other neuraxial anesthesia is planned, obtain the anesthesia team's drug- and dose-specific plan, including catheter removal and subsequent dosing, instead of using the generic DOAC table.
 2. Avoid overnight fasting-- No solid food x 6hrs prior to surgery; clear liquid diet until 2 hours prior
 3. Plan for epidural analgesia as part of a multi-modal anti-nociceptive protocol
 4. Pre-operative Labs: CBC, Basic metabolic panel, PT/PTT/INR and B-type natriuretic peptide (BNP)  

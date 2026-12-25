@@ -8,14 +8,15 @@ for any indication OTHER than
 D.V.T. or P.E. within past 3 months
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Last dose of therapeutic DOAC day 3 prior to the operation (i.e. at least 48 hours between dosing and operation) for the majority of patients, except:
+Use the shared provider reference for therapeutic-dose DOAC interruption and resumption, based on drug, CrCl, bleeding risk, and neuraxial plan:
+https://nealbarshes-protocols.github.io/Protocols/Protocols_AllPatients/PreOp_DOACTiming.html
 
-Last dose of therapeutic dabigatran day 5 prior to the operation (i.e. at least 4 days between dosing and operation) if eGFR <50mL/min [? check -- was given as CrCl].
+Record the exact last-dose and restart date/time on the patient sheet. For neuraxial procedures/catheters, CrCl <30 mL/min, minimal-risk procedures, or urgent surgery, use a separate individualized anesthesia/anticoagulation plan.
 
 NO "BRIDGING" BEFORE THE OPERATION.
 NO "BRIDGING" AFTER THE OPERATION, only prophylaxis-dose enoxaparin or heparin for DVT prevention starting ______.
 
-Restart prior DOAC dosing day 3 or after.
+Restart the established regimen only after adequate hemostasis and clinician authorization, using the shared timing reference and the documented patient-specific restart plan.
 For nonvalvular atrial fibrillation, the usual apixaban dose is 5 mg by mouth twice daily. Use 2.5 mg twice daily when at least TWO of the following apply:
 (1) age >=80 years;
 (2) body weight <=60 kg; or
