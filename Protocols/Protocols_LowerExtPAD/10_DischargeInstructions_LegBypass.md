@@ -12,8 +12,8 @@ PHYSICAL ACTIVITY:
       As tolerated
     BATHING
         : Leave dressing in place for an additional 24 hours (one day). After it is removed,
-        ok to shower with incision open (uncovered). Do NOT submerge left
-        arm in water for two weeks.
+        ok to shower with incision open (uncovered). Do NOT submerge your
+        incisions in water for two weeks.
     SEXUAL ACTIVITY/SEXUAL INTERCOURSE
       No strenuous activity for two weeks.
     DRIVING (MOTOR VEHICLE OR OPERATE MACHINERY)
@@ -98,4 +98,4 @@ shoes.
 your health care team.
 - Take your shoes and socks off at every
 check-up and have your doctor look at
-your feet. Tell your Prime Care team
+your feet.
