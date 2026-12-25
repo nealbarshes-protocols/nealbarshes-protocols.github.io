@@ -39,7 +39,7 @@ This protocol describes a procedure that is typically clinic-based: clean (not s
 
 ## Post-operative Care
 1. acetaminophen (Tylenol) 500mg PO q6 hours.
-2. diphenhydramine (Benadryl) 25mg q3 hours for itching or redness at injection sites. 
+2. Diphenhydramine 25 mg by mouth every 6 hours as needed for itching; maximum 100 mg in 24 hours. May cause drowsiness; do not drive after taking it.
 
 If cellulitis: cephalexin, Augmentin; doxycycline or moxifloxacin if PCN allergy.
 

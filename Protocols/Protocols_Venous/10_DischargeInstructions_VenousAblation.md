@@ -4,7 +4,7 @@ ADD UNDER "DISCHARGE MEDICATIONS SECTION"
 
 Acetaminophen (Tylenol or generic equivalent of Tylenol) 500mg up to every 6 hours for mild to moderate pain. 
 
-Diphenhydramine (Benadryl or generic equivalent of Benadryl) 25-50mg up to every 3 hours for itching or pain at injection sites. 
+Diphenhydramine 25 mg by mouth every 6 hours as needed for itching; maximum 100 mg in 24 hours. May cause drowsiness; do not drive after taking it.
 
 
 
