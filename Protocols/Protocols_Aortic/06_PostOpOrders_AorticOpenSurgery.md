@@ -28,7 +28,7 @@ SICU admission with "SICU Mandatory Orders" order set
 ### Fluid management  
 1. Confirm amount of IVF given intraoperatively by anesthesia team to estimate fluid balance and to guide ongoing resuscitation/diuresis
 2. Normal saline or lactated ringers 75cc/hr x 12hr (no more than 1.5L/day)
-3. FFP and/or pRBC if uop < 0.5cc/hr or hypotension (MAP < 65)
+3. FFP and/or pRBC if UOP <0.5 mL/kg/hr or hypotension (MAP < 65)
 4. Foley and strict I’s & Os at least q2h x 24hr  
 
 ### Diet & Bowel Regimen, at discretion of attending surgeon  
@@ -56,7 +56,7 @@ Considerations:
 5. Physical therapy consultation
 6. Text order: “Keep overhead lights on and curtains open during daytime hours (7a-9p)
 7. Discontinue continuous IVF infusion by noon
-8. Remove foley catheter by noon if creatinine stable and uop adequate
+8. Remove foley catheter by noon if creatinine stable and UOP adequate
 9. Wean supplemental O2 to patient’s baseline for oxygen saturation > 90%
 10. Incentive spirometry x10 repetitions q2h
 11. Diet & Bowel Regimen, at discretion of attending surgeon. Consider: Advancement to solid diet;
