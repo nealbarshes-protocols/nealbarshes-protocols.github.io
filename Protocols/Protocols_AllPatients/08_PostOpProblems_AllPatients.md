@@ -63,7 +63,7 @@ Consult cardiology or vascular medicine consult if:
 #3: any new findings on EKG.
 
 
-#### Anemia (hemoglobin <11%):
+#### Anemia (hemoglobin <11 g/dL):
 Discuss RBC transfusion with staff surgeon.
 
 Consider IV iron if transferrin saturation (TSAT) <15% (more predictive of benefits of IV iron than serum ferritin); TSAT <20%, or ferritin >100 mcg/L.
