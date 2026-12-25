@@ -100,7 +100,7 @@ Show ^IsOnRx ^Exenatide  ^Indent = 5
 Show ^Text ^Ozempic (weekly) vs. Rybelsus (daily):  ^Indent = 5
 Show ^IsOnRx ^Semaglutide  ^Indent = 5     
 
-Show ^ Text ^DO NOT TAKE these medications for THREE DAYS before surgery: ^Indent = 5 
+Show ^ Text ^WITHHOLD these SGLT2 medications for AT LEAST THREE DAYS before elective surgery: ^Indent = 5 
 Show ^Text ^Jardiance: ^indent = 5 
 Show ^IsOnRx ^Empagliflozin ^Indent = 5
 Show ^Text ^Invokana: ^indent = 5 
@@ -108,9 +108,11 @@ Show ^IsOnRx ^Canagliflozin ^Indent = 5
 Show ^Text ^Farxiga: ^indent = 5 
 Show ^IsOnRx ^Dapagliflozin ^Indent = 5
 Show ^Text ^Brenzavvy: ^indent = 5
-Show ^IsOnRx ^Bexaglifoxin    ^Indent = 5
+Show ^IsOnRx ^Bexagliflozin    ^Indent = 5
+Show ^ Text ^WITHHOLD ertugliflozin for AT LEAST FOUR DAYS before elective surgery: ^Indent = 5
 Show ^Text ^Steglatro: ^indent = 5 
 Show ^IsOnRx ^Ertugliflozin ^Indent = 5
+Show ^ Text ^Restart SGLT2 medications only when clinically stable and oral intake has resumed, following the treating team's instructions. ^Indent = 5
                                 
 Show ^ Text ^Additional daily GLP-1 medications covered by the individualized plan: ^Indent = 5 
 Show ^Text ^Victoza / Saxenda: ^indent = 5 
