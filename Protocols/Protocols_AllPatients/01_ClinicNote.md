@@ -22,7 +22,8 @@ New Patient
 {FLD:CHECK [X/0]}99205, 60 minutes    high 				
 
 Established Patient (seen by our providers within 3 YEARS)
-{FLD:CHECK [X/0]}99024, post-op within global (0-90 days  of surgery, depending on procedure)
+{FLD:CHECK [X/0]}99024, post-op within global (0-90 days of surgery, depending
+    on procedure)
 {FLD:CHECK [X/0]}99212, 20 minutes	    problem focused 	
 {FLD:CHECK [X/0]}99213, 30 minutes	    exp prob focused
 {FLD:CHECK [X/0]}99214, 45 minutes	    detailed 		
@@ -61,8 +62,9 @@ primary reason for appointment: |PATIENT NAME| is a |PATIENT AGE| year-old
 |PATIENT SEX| who is being seen in our vascular surgery clinic for 
  {FLD:TEXT (1-40 CHAR) REQ}.
 
-Current + recent clinical history, symptoms. Please use OLDCARTS-type descriptors for pain: Onset, Location, Duration, Character, Aggravating factors, 
-Relieving factors, Timing/frequency, and Severity. 
+Current + recent clinical history, symptoms. Please use OLDCARTS-type
+descriptors for pain: Onset, Location, Duration, Character, Aggravating
+factors, Relieving factors, Timing/frequency, and Severity.
 {FLD:WP 10/70}
 
 
@@ -90,8 +92,10 @@ Patient weights:
 2. Neurological:
 {FLD:CHECK [X/0]}not assessed
 {FLD:CHECK [X/0]}full and symmetric upper and lower extremity strength
-{FLD:CHECK [X/0]}obvious upper extremity weakness on {FLD:LEFT/RIGHT/BOTH} side(s)
-{FLD:CHECK [X/0]}obvious lower extremity weakness on {FLD:LEFT/RIGHT/BOTH} side(s)
+{FLD:CHECK [X/0]}obvious upper extremity weakness on {FLD:LEFT/RIGHT/BOTH}
+    side(s)
+{FLD:CHECK [X/0]}obvious lower extremity weakness on {FLD:LEFT/RIGHT/BOTH}
+    side(s)
 {FLD:CHECK [X/0]}other: {FLD:TEXT (1-40 CHAR)}
 
 3. Speech: 
@@ -284,14 +288,18 @@ Assessment/Diagnoses/Problem list and Management Plan:
 {FLD:WP 4 LINES 60,IND 6,WP}
 
 
-Our current recommended plan for antiplatelet and anticoagulant medications related to PERIPHERAL ARTERY DISEASE management or related to PROCEDURES 
-done for peripheral vascular pathologies is:
+Our current recommended plan for antiplatelet and anticoagulant medications
+related to PERIPHERAL ARTERY DISEASE management or related to PROCEDURES done
+for peripheral vascular pathologies is:
 
 1. aspirin 81mg daily?  {FLD:NO/YES,}.
-2. clopidogrel (Plavix)? {FLD:NO/YES,} 75mg daily for a duration of {FLD:TEXT (1-15 CHAR)}.
-3. rivaroxaban (Xarelto) 2.5mg BID. {FLD:NO/YES,} NOTE: This dosing is based on lowered cardiovascular and limb events in the VOYAGER trial. It is 
-a low dose and is NOT considered therapeutic anticoagulation.  
-4. Other antiplatelets or anticoagulants, with dosage, duration, and indication here:
+2. clopidogrel (Plavix)? {FLD:NO/YES,} 75mg daily for a duration of
+   {FLD:TEXT (1-15 CHAR)}.
+3. rivaroxaban (Xarelto) 2.5mg BID. {FLD:NO/YES,} NOTE: This dosing is based on
+   lowered cardiovascular and limb events in the VOYAGER trial. It is a low
+   dose and is NOT considered therapeutic anticoagulation.
+4. Other antiplatelets or anticoagulants, with dosage, duration, and indication
+   here:
 {FLD:TEXT 3 LINES}
 
 

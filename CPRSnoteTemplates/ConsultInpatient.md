@@ -11,7 +11,8 @@ Consult question: {FLD:TEXT (1-40 CHAR) REQ}.
 --------------------------------------------
 MEDICALLY-APPROPRIATE HISTORY & PHYSICAL
 --------------------------------------------
-Relevant history provided by the patient, patient family members, referring team:
+Relevant history provided by the patient, patient family members, referring
+team:
 {FLD:WP 10/70}
 
 
@@ -39,20 +40,21 @@ Our working diagnosis for the consulting problem/question is:
 We are asking the referring physician/team to do the following:
 {FLD:WP 10/70}
 
-Our vascular surgery team will provide the following additions to this patient's 
-management:
+Our vascular surgery team will provide the following additions to this
+patient's management:
 {FLD:WP 10/70}
 
-I have personally discussed this working diagnosis and management plan with staff vascular surgeon 
-Dr. {FLD:TEXT (1-30 CHAR) REQ}.
+I have personally discussed this working diagnosis and management plan with
+staff vascular surgeon Dr. {FLD:TEXT (1-30 CHAR) REQ}.
 
 
 -------------------------------------------------------
 COMMUNICATION TO REQUESTING PROVIDER
 -------------------------------------------------------
-Discussed assessment and plan with {FLD:TEXT (1-30 CHAR) REQ} at {FLD:DATE & TIME (REQUIRED)}. 
+Discussed assessment and plan with {FLD:TEXT (1-30 CHAR) REQ} at
+{FLD:DATE & TIME (REQUIRED)}.
 
-The aforementioned recommendations were reviewed with this health care provider 
+The aforementioned recommendations were reviewed with this health care provider
 and verbally acknowledged as understood. 
 
 -------------------------------------------------------

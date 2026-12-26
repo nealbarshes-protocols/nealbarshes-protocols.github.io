@@ -8,28 +8,28 @@
 <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-YPLVGC5FDP');</script>
 <style>
 body { margin: 0; padding: 16px; background: #fff; color: #000; font: 14px/1.45 Consolas, Menlo, "Liberation Mono", monospace; }
-main { max-width: 80ch; }
+main { width: calc(79ch + 16px); max-width: 100%; }
 .help { color: #595959; user-select: none; -webkit-user-select: none; }
 .help b, .add { color: #2F5496; }
-.text { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0 0 30px; }
-.add { border-left: 3px solid #2F5496; padding-left: 9px; margin: 14px 0 14px -12px; }
-.text > :first-child { margin-top: 0; }
+.text { white-space: pre; overflow-x: auto; margin: 0 0 30px; border-left: 3px solid #000; padding-left: 12px; }
+.text > div + div { margin-top: 1.45em; }
 button { font: inherit; color: #000; background: #fff; border: 1px solid #000; padding: 2px 10px; cursor: pointer; }
 button:hover, button:focus-visible { background: #000; color: #fff; }
 .bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; align-items: center; border-top: 1px solid #000; padding: 8px 0; margin-bottom: 8px; }
-.bar.opt { border-top: 1px dashed #767676; }
+.bar.opt { flex-wrap: nowrap; border-top: 1px dashed #767676; }
 .bar + .bar.opt { border-top: 0; }
 </style>
 </head>
 <body>
 <main>
 <div class="help">
-<p>{{ page.title }}{% if page.additions %}<br>Black: standard text for all patients. <b>Blue: added for {{ page.procedure }}.</b>{% endif %}<br>Copying gives plain text, without the colors or gray notes.</p>
+<p>{{ page.title }}{% if page.additions %}<br>Black: standard text for all patients. <b>Blue: added for {{ page.procedure }}.</b>{% endif %}<br>Each button copies everything beside the black bar, as plain text.{% if page.credit %}<br>{{ page.credit }}{% endif %}</p>
 </div>
 {%- capture diet %}{% include discharge_diet.txt %}{% endcapture -%}
 {%- capture followup %}{% include discharge_followup.txt %}{% endcapture -%}
 {%- assign a = page.additions -%}
-{%- assign sections = "medications,activity,diet,followup" | split: "," -%}
+{%- assign sections = "medications,activity,diet,wound,followup" | split: "," -%}
+{%- if page.standard == false -%}{%- assign diet = "" -%}{%- assign followup = "" -%}{%- endif -%}
 {%- for s in sections -%}
 {%- assign add = a[s] | strip -%}
 {%- assign optkey = s | append: "_options" -%}
@@ -38,6 +38,7 @@ button:hover, button:focus-visible { background: #000; color: #fff; }
 {%- case s -%}
 {%- when "medications" -%}{%- assign head = 'Add to "DISCHARGE MEDICATIONS"' -%}
 {%- when "activity" -%}{%- assign head = 'Add to "PHYSICAL ACTIVITY"' -%}
+{%- when "wound" -%}{%- assign head = 'Add to the wound care instructions' -%}
 {%- when "diet" -%}{%- assign head = 'Replace "DIETARY INSTRUCTIONS"' -%}{%- assign std = diet | strip -%}
 {%- when "followup" -%}{%- assign head = 'Replace "RESOURCES/FOLLOW-UP CARE"' -%}{%- assign std = followup | strip -%}
 {%- endcase -%}
@@ -54,6 +55,19 @@ button:hover, button:focus-visible { background: #000; color: #fff; }
 {%- endfor %}
 </main>
 <script>
+// CPRS notes are 80 characters wide. Break lines at 79 so they paste cleanly.
+function wrap79(line) {
+  if (line.length <= 79) return line;
+  var indent = line.match(/^\s*/)[0], hang = indent + (/^\s*[-:] /.test(line) ? '  ' : '');
+  var words = line.trim().match(/\d{3} \d{4}\S*|\S+/g), out = [], cur = indent;
+  words.forEach(function (w) {
+    var gap = cur.trim() ? ' ' : '';
+    if (cur.trim() && (cur + gap + w).length > 79) { out.push(cur); cur = hang + w; } else cur += gap + w;
+  });
+  out.push(cur);
+  return out.join('\n');
+}
+document.querySelectorAll('.text > div').forEach(function (d) { d.textContent = d.textContent.split('\n').map(wrap79).join('\n'); });
 document.querySelectorAll('button').forEach(function (b) {
   b.addEventListener('click', function () {
     var parts = b.parentNode.nextElementSibling.children;

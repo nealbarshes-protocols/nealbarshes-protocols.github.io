@@ -5,14 +5,14 @@ nav_exclude: true
 procedure: peritoneal dialysis catheter
 additions:
   medications: |
+    Take acetaminophen (Tylenol or generic equivalent of Tylenol) 500mg every 6 hours for the first few days. Do not take more than 2 grams of acetaminophen from this or other sources in a 24 hour period.
+
     Take docusate/senna tablet twice a day to prevent constipation. Constipation is common after operation, both because of the operation itself and also because of medications used for anesthesia.  Preventing constipation can help with pain control.
   medications_options:
-    - option: "Tylenol #3"
+    - option: "Acetaminophen only: seizure history or interacting antidepressant"
+    - option: "With tramadol, if needed"
       text: |
-        Acetaminophen (generic equivalent of Tylenol or name-brand Tylenol) 500mg up to every 6 hours for mild to moderate pain. Tylenol #3 up to every four hours as needed for severe pain at the catheter insertion site. Do not take more than 2 grams of acetaminophen (Tylenol) from this or other sources in a 24 hour period. Dispose of all unused prescription pain medication pills at CVS or Walgreens within one month of surgery.
-    - option: "Tramadol"
-      text: |
-        Acetaminophen (generic equivalent of Tylenol or name-brand Tylenol) 500mg up to every 6 hours for mild to moderate pain. Tramadol (new prescription added today) up to every four hours as needed for severe pain at the catheter insertion site. Dispose of all unused prescription pain medication pills at CVS or Walgreens within one month of surgery.
+        Only if acetaminophen is not enough: tramadol (new prescription added today) 50mg up to every 12 hours as needed for severe pain at the catheter insertion site, for a few days at most. Dispose of all unused prescription pain medication pills at CVS or Walgreens within one month of surgery.
   activity: |
     No heavy lifting for 6 weeks. Leave dressing in place until seen in post-operative clinic or by dialysis center for evaluation/training. 
 
