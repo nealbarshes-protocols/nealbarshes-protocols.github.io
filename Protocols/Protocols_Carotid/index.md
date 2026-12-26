@@ -8,21 +8,12 @@ nav_order: 4
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-YPLVGC5FDP"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());
 gtag('config', 'G-YPLVGC5FDP'); </script>
 
-### default orders / protocols for carotid operations (carotid endarterectomies [CEAs], transcarotid revascularization [TCARs])
+### Carotid operations: carotid endarterectomy (CEA) and transcarotid revascularization (TCAR)
 
+**Before the operation.** Review the chart with the [Brillians carotid script](https://nealbarshes-protocols.github.io/Protocols/Protocols_Carotid/04_BrilliansCode_Carotid.md), which includes risk calculators. Use the [carotid anatomy memo](https://nealbarshes-protocols.github.io/Protocols/Protocols_Carotid/03_PtInfo_VascularAnatomy_CarotidArtery.pdf) to explain the operation to the patient. Then complete the [all-patient checklist](https://nealbarshes-protocols.github.io/Protocols/Protocols_AllPatients/05_PreOpChecklist_AllPatients.md) plus the added items for [**CEA or TCAR**](https://nealbarshes-protocols.github.io/Protocols/Protocols_Carotid/05_PreOpChecklist_CEA-TCAR) or for [**Barostim**](https://nealbarshes-protocols.github.io/Protocols/Protocols_Carotid/05_PreOpChecklist_Barostim).
 
-|num| Component |
-| --- | --- |
-|01 | History/ROS, additional info to solicit |
-|02 | Patient instructions, pre-op |
-|03 | [Patient education, pre-op: cerebrovascular anatomy memo](https://nealbarshes-protocols.github.io/Protocols/Protocols_Carotid/03_PtInfo_VascularAnatomy_CarotidArtery.pdf) |
-|04 | [Brillians code: carotid w/ risk calculators](https://nealbarshes-protocols.github.io/Protocols/Protocols_Carotid/04_BrilliansCode_Carotid.md)  |
-|05 | [Pre-op checklist, additional for CEA-TCAR](https://nealbarshes-protocols.github.io/Protocols/Protocols_Carotid/05_PreOpChecklist_CEA-TCAR) |
-|05 | [Pre-op checklist, additional for BaroStim](https://nealbarshes-protocols.github.io/Protocols/Protocols_Carotid/05_PreOpChecklist_Barostim) |
-|06 | [<b>Post-op orders: CEA-TCAR</b>](https://nealbarshes-protocols.github.io/Protocols/Protocols_Carotid/06_PostOpOrders_Carotid) |
-|07 | [Post-op problems: protocols](https://nealbarshes-protocols.github.io/Protocols/Protocols_Carotid/09_PostOpProblems_Carotid) |
-|08 | Inpatient SOAP note template |
-|09 | Discharge planning |
-|10 | [Patient discharge instructions](https://nealbarshes-protocols.github.io/Protocols/Protocols_Carotid/10_DischargeInstructions_Carotid.md) |
-|11 | Patient education, post-op |
-|12 | Clinic follow-up |
+**After the operation.** Enter the [**carotid post-op orders**](https://nealbarshes-protocols.github.io/Protocols/Protocols_Carotid/06_PostOpOrders_Carotid).
+
+**If something goes wrong.** Go straight to [**neck hematoma**](https://nealbarshes-protocols.github.io/Protocols/Protocols_AllPatients/OnCallProblems.html#neck-hematoma-after-carotid-surgery) or [**headache**](https://nealbarshes-protocols.github.io/Protocols/Protocols_AllPatients/OnCallProblems.html#headache-after-carotid-surgery).
+
+**Going home.** Use the [carotid discharge instructions](https://nealbarshes-protocols.github.io/Protocols/Protocols_Carotid/10_DischargeInstructions_Carotid).

@@ -8,22 +8,12 @@ nav_order: 6
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-YPLVGC5FDP"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());
 gtag('config', 'G-YPLVGC5FDP'); </script>
 
-### default orders / protocols for patients getting dialysis access established
+### Dialysis access: AV fistula (AVF), AV graft (AVG) and peritoneal dialysis catheter
 
+These are typically outpatient operations, so there are no inpatient post-op orders or progress notes.
 
-|num| Component |
-| --- | --- |
-|01 | History/ROS, additional info to solicit |
-|02 | [Patient instructions, pre-op: flyer for no blood draws](https://nealbarshes-protocols.github.io/Protocols/Protocols_DialysisAccess/03_PatientInstructions_NoArmBloodDraws.pdf) |
-|03 | Patient education, pre-op |
-|04 | Brillians code  |
-|05 | [Pre-op: iMed consent](https://nealbarshes-protocols.github.io/Protocols/Protocols_DialysisAccess/05_DialysisAccess_PreOp_iMed.md) |
-|06 | <i>Post-op orders: n/a (typically outpatient surgery only)</i> |
-|07 | Post-op problems: protocols |
-|08 | <i>Inpatient SOAP note template: n/a (typically outpatient surgery only)</i> |
-|09 | <i>Discharge planning: n/a (typically outpatient surgery only) </i> |
-|10 | [Patient discharge instructions: AVF or AVG](https://nealbarshes-protocols.github.io/Protocols/Protocols_DialysisAccess/10_DischargeInstructions_AVFAVG.md) |
-|10 | [Patient discharge instructions: peritoneal dialysis catheter](https://nealbarshes-protocols.github.io/Protocols/Protocols_DialysisAccess/10_DischargeInstructions_PDcatheter.md) |
-|11 | [Patient education, post-op, LEFT arm](https://nealbarshes-protocols.github.io/Protocols/Protocols_DialysisAccess/11_PostOpPtInfo_AVF-AVG_LEFTarm.pdf) |
-|11 | [Patient education, post-op, RIGHT arm](https://nealbarshes-protocols.github.io/Protocols/Protocols_DialysisAccess/11_PostOpPtInfo_AVF-AVG_RIGHTarm.pdf) |
-|12 | [Clinic follow-up: estimating volume-flow with SonoSite](https://nealbarshes-protocols.github.io/Protocols/Protocols_DialysisAccess/12_Clinic_VolumeFlowSonosite.md) |
+**Before the operation.** Protect the arm: give the patient the [no blood draws flyer](https://nealbarshes-protocols.github.io/Protocols/Protocols_DialysisAccess/03_PatientInstructions_NoArmBloodDraws.pdf). For the consent, use these [**iMed choices**](https://nealbarshes-protocols.github.io/Protocols/Protocols_DialysisAccess/05_DialysisAccess_PreOp_iMed.md); they differ for patients who are **not yet on dialysis**.
+
+**Going home.** Use the discharge instructions for an [**AVF or AVG**](https://nealbarshes-protocols.github.io/Protocols/Protocols_DialysisAccess/10_DischargeInstructions_AVFAVG) or for a [**peritoneal dialysis catheter**](https://nealbarshes-protocols.github.io/Protocols/Protocols_DialysisAccess/10_DischargeInstructions_PDcatheter). After an AVF or AVG, also give the handout for the [left arm](https://nealbarshes-protocols.github.io/Protocols/Protocols_DialysisAccess/11_PostOpPtInfo_AVF-AVG_LEFTarm.pdf) or [right arm](https://nealbarshes-protocols.github.io/Protocols/Protocols_DialysisAccess/11_PostOpPtInfo_AVF-AVG_RIGHTarm.pdf).
+
+**In clinic.** Here is how to [estimate volume flow with the SonoSite](https://nealbarshes-protocols.github.io/Protocols/Protocols_DialysisAccess/12_Clinic_VolumeFlowSonosite.md).

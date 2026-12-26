@@ -14,7 +14,8 @@ EVENTS and ACTIONS of this HOSPITALIZATION:
 >>   with an admission diagnosis of |ADMIT DX|.
 
 
-New/active problems for this hospitalization and their respective management plans consist of:
+New/active problems for this hospitalization and their respective management
+plans consist of:
 
 1. Problem 1:{FLD:TEXT (1-40 CHAR)}
 {FLD:WP 4 LINES 60,IND 6,WP}

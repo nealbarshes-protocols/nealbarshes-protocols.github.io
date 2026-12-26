@@ -21,7 +21,7 @@ The consent form must include amputation at the appropriate (planned) level. In 
 ## In-hospital recovery:
 Please use these [<b>post-op orders</b>](https://github.com/nealbarshes/nealbarshes.github.io/blob/main/tutorials/leg-amputation/index.md#post-operative-orders) following leg amputation.
 
-Here are [discharge instructions](https://nealbarshes-protocols.github.io/Protocols/Protocols_LowerExtAmp/10_DischargeInstructions_LegAmp.md). 
+Here are [discharge instructions](https://nealbarshes-protocols.github.io/Protocols/Protocols_LowerExtAmp/10_DischargeInstructions_LegAmp). 
 
 
 ### Early post-op

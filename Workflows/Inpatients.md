@@ -55,7 +55,17 @@ When writing orders on medications you are unfamiliar with, use a pharmacy refer
 
 
 
-#### Admission Orders 
+#### Post-op orders
+
+Start with the default orders, then add the specific ones if the operation is listed.
+
+| After... | Use |
+| --- | --- |
+| **any** operation | [default post-op orders](https://nealbarshes-protocols.github.io/Protocols/Protocols_AllPatients/07_PostOpOrders_AllPatients) |
+| **carotid** endarterectomy or TCAR | [carotid orders](https://nealbarshes-protocols.github.io/Protocols/Protocols_Carotid/06_PostOpOrders_Carotid) |
+| **open aortic** surgery | [open aortic orders](https://nealbarshes-protocols.github.io/Protocols/Protocols_Aortic/06_PostOpOrders_AorticOpenSurgery) |
+| an **angiogram through the wrist** | [TR band orders](https://nealbarshes-protocols.github.io/Protocols/Protocols_LowerExtPAD/06_PostOpOrders_Angio_TRBand) |
+| **leg amputation** | [amputation orders](https://github.com/nealbarshes/nealbarshes.github.io/blob/main/tutorials/leg-amputation/index.md#post-operative-orders) |
 
 
 <hr>
@@ -67,6 +77,7 @@ Use these note-writing templates for inpatient notes:
 | description | type |  
 | --- | --- |
 | [progress note, main body](https://raw.githubusercontent.com/nealbarshes-protocols/nealbarshes-protocols.github.io/refs/heads/main/CPRSnoteTemplates/InpatientNote_Body.md) | dialog |  
+| [consult follow-up note](https://nealbarshes-protocols.github.io/CPRSnoteTemplates/ConsultInpatient_FollowUp.md), for patients on another team | dialog |  
 | [exam, surgical site](https://raw.githubusercontent.com/nealbarshes-protocols/nealbarshes-protocols.github.io/refs/heads/main/CPRSnoteTemplates/Exam_SurgicalSite.md) | dialog |  
 | [exam, vascular/pulse](https://raw.githubusercontent.com/nealbarshes-protocols/nealbarshes-protocols.github.io/refs/heads/main/CPRSnoteTemplates/Exam_VascularLowerExt.md) | dialog |  
 | [chart summary](https://raw.githubusercontent.com/nealbarshes-protocols/nealbarshes-protocols.github.io/refs/heads/main/CPRSnoteTemplates/ChartSummary.md) | dialog |  

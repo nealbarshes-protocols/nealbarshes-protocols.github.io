@@ -97,8 +97,10 @@ We are asking the primary team to do the following:
 {FLD:WP 10/70}
 
 Next vascular surgery visit:
-{FLD:CHECK [X/0]} We will see the patient again. When: {FLD:TEXT (1-40 CHAR)}
-{FLD:CHECK [X/0]} We are signing off. Please call us if: {FLD:TEXT (1-40 CHAR)}
+{FLD:CHECK [X/0]} We will see the patient again. When:
+    {FLD:TEXT (1-40 CHAR)}
+{FLD:CHECK [X/0]} We are signing off. Please call us if:
+    {FLD:TEXT (1-40 CHAR)}
 Outpatient follow-up plan: {FLD:TEXT (1-40 CHAR)}
 
 
@@ -106,8 +108,8 @@ Outpatient follow-up plan: {FLD:TEXT (1-40 CHAR)}
 STAFF SURGEON AND COMMUNICATION
 ============================================================================
 I discussed this patient, today's findings, and this plan with staff vascular
-surgeon Dr. {FLD:TEXT (1-30 CHAR) REQ}, who is responsible for this patient's
-vascular surgery consult care.
+surgeon Dr. {FLD:TEXT (1-30 CHAR) REQ}, who is responsible for this
+patient's vascular surgery consult care.
 
 Did the staff surgeon also see the patient in person today?
 {FLD:CHECK [X/0]} Yes
@@ -116,5 +118,5 @@ Did the staff surgeon also see the patient in person today?
 Staff surgeon's own total time on this patient today, in minutes (only if the
 visit will be coded by time): {FLD:TEXT (1-40 CHAR)}
 
-Recommendations discussed with {FLD:TEXT (1-30 CHAR) REQ} of the primary team
-at {FLD:DATE & TIME (REQUIRED)}.
+Recommendations discussed with {FLD:TEXT (1-30 CHAR) REQ} of the primary
+team at {FLD:DATE & TIME (REQUIRED)}.

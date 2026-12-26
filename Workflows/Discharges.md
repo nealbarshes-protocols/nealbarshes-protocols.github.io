@@ -68,7 +68,19 @@ Include generic and procedure-specific instructions that are on the GitHub site.
 
 ### Generate the discharge instructions.
 Notes tab --> New Note --> “DISCHARGE INSTRUCTIONS TO PATIENT”
-Include elements from [discharge instruction templates for all patients](http://nealbarshes-protocols.github.io/Protocols/Protocols_AllPatients/10_DischargeInstructions_AllPatients) and [procedure- or disease process-specific instructions](https://nealbarshes-protocols.github.io/Protocols/) that are on this site.
+Use the instructions for the operation. Each page already includes the standard text for all patients (black) plus its additions (blue), with a Copy button for each section. If the operation is not listed, use the [standard text for all patients](https://nealbarshes-protocols.github.io/Protocols/Protocols_AllPatients/10_DischargeInstructions_AllPatients).
+
+| After... | Use |
+| --- | --- |
+| **carotid** surgery | [carotid](https://nealbarshes-protocols.github.io/Protocols/Protocols_Carotid/10_DischargeInstructions_Carotid) |
+| **vein ablation** | [vein ablation](https://nealbarshes-protocols.github.io/Protocols/Protocols_Venous/10_DischargeInstructions_VenousAblation) |
+| **AV fistula or graft** | [AVF or AVG](https://nealbarshes-protocols.github.io/Protocols/Protocols_DialysisAccess/10_DischargeInstructions_AVFAVG) |
+| **peritoneal dialysis catheter** | [PD catheter](https://nealbarshes-protocols.github.io/Protocols/Protocols_DialysisAccess/10_DischargeInstructions_PDcatheter) |
+| **leg angiogram** | [leg angiogram](https://nealbarshes-protocols.github.io/Protocols/Protocols_LowerExtPAD/10_DischargeInstructions_LegAngio) |
+| **leg bypass** | [leg bypass](https://nealbarshes-protocols.github.io/Protocols/Protocols_LowerExtPAD/10_DischargeInstructions_LegBypass) |
+| **leg amputation** | [leg amputation](https://nealbarshes-protocols.github.io/Protocols/Protocols_LowerExtAmp/10_DischargeInstructions_LegAmp) |
+| going home with a **wound VAC** | [wound VAC](https://nealbarshes-protocols.github.io/Protocols/Protocols_LowerExtPAD/10_DischargeInstructions_WoundVAC) |
+
 
 
 ### Confirm plans for discharge.
