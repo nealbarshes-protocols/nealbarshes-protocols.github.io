@@ -13,7 +13,9 @@ additions:
 
     No strenuous neck activity or driving for 2 weeks.
   followup: |
-    Monitor for: fevers, neck swelling, single sided weakness or numbness.
+    CALL 911 RIGHT AWAY for any of these: neck swelling, trouble breathing, weakness, numbness, or trouble speaking.
+
+    Also monitor for fevers.
 
     Your follow-up appointment will be face to face in 2 weeks.
 
