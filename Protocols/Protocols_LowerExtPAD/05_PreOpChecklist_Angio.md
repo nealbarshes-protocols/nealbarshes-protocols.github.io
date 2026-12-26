@@ -1,1 +1,1 @@
-[ ] able to lay flat (supine) for 2+ hours
+[ ] able to lie flat (supine) for 2+ hours

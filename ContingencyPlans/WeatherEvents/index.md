@@ -10,7 +10,7 @@ nav_exclude: true
 3. Acting service chief schedules MS Teams meetings for daily huddles / situational awareness.
 4. Acting service chief sends initial team email for back-up communication modality (in case SMS, voice nonfunctional).
 5. All team members fill gas tanks, have on-call bags, and transportation apps (Houston TransSTAR, Google Maps +- Waze).
-6. Plan for possibilty of intern in-house overnight call by scheduling day off prior to anticipated storm arrival days.
+6. Plan for possibility of intern in-house overnight call by scheduling day off prior to anticipated storm arrival days.
 
 ### If-Then Decisions:
 

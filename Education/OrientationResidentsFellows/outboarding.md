@@ -17,7 +17,7 @@ nav_order: 9
 </head>
 
 # "Out-boarding" at the end of the rotation: 
-1. Return your two-piece led to Dr. Zamani.
+1. Return your two-piece lead to Dr. Zamani.
 2. Clear ALL your CPRS alerts.
 3. Sign all D/C summaries and orders.
 4. Assign a "surrogate" signer: under "Tools", "Options", "Surrogates" tab. Should be the resident taking over your role.

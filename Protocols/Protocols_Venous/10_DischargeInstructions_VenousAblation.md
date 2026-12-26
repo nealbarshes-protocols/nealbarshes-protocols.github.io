@@ -7,7 +7,7 @@ additions:
   medications: |
     Acetaminophen (Tylenol or generic equivalent of Tylenol) 500mg up to every 6 hours for mild to moderate pain.
 
-    Diphenydramine (Benadryl or generic equivalent of Benadryl) 25-50mg up to every 3 hours for itching or pain at injection sites.
+    Diphenhydramine 25 mg by mouth every 6 hours as needed for itching; maximum 100 mg in 24 hours. May cause drowsiness; do not drive after taking it.
   activity: |
     Leave elastic compression dressing on for 48 hours.  After this, you may remove it and shower. After this, use TED hose or compression stockings when awake and walking. Elevate your leg on 1-2 pillows when you sleep at night.
 

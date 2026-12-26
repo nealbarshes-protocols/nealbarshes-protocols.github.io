@@ -57,7 +57,7 @@ Previous admissions with LOS (reverse chronological order):
 PATIENT SYMPTOMS AND RECENT HISTORY
 ============================================================================
 
-primary reason for appointment: : |PATIENT NAME| is a |PATIENT AGE| year-old 
+primary reason for appointment: |PATIENT NAME| is a |PATIENT AGE| year-old 
 |PATIENT SEX| who is being seen in our vascular surgery clinic for 
  {FLD:TEXT (1-40 CHAR) REQ}.
 
@@ -178,19 +178,19 @@ posterior tibial:
 RIGHT LOWER EXTREMITY, --INSONATION (Doppler)---------
 dorsalis pedis:
 {FLD:CHECK [X/0]}sharp systolic upstroke		
-{FLD:CHECK [X/0]}delayed sytolic upstroke
+{FLD:CHECK [X/0]}delayed systolic upstroke
 {FLD:CHECK [X/0]}monophasic
 {FLD:CHECK [X/0]}absent
 {FLD:CHECK [X/0]}not assessed
 posterior tibial:
 {FLD:CHECK [X/0]}sharp systolic upstroke
-{FLD:CHECK [X/0]}delayed sytolic upstroke
+{FLD:CHECK [X/0]}delayed systolic upstroke
 {FLD:CHECK [X/0]}monophasic
 {FLD:CHECK [X/0]}absent
 {FLD:CHECK [X/0]}not assessed
 fibular (peroneal), ant. communicating branch:
 {FLD:CHECK [X/0]}sharp systolic upstroke
-{FLD:CHECK [X/0]}delayed sytolic upstroke
+{FLD:CHECK [X/0]}delayed systolic upstroke
 {FLD:CHECK [X/0]}monophasic
 {FLD:CHECK [X/0]}absent
 {FLD:CHECK [X/0]}not assessed
@@ -225,19 +225,19 @@ posterior tibial:
 --INSONATION (Doppler)---------
 dorsalis pedis:
 {FLD:CHECK [X/0]}sharp systolic upstroke		
-{FLD:CHECK [X/0]}delayed sytolic upstroke
+{FLD:CHECK [X/0]}delayed systolic upstroke
 {FLD:CHECK [X/0]}monophasic
 {FLD:CHECK [X/0]}absent
 {FLD:CHECK [X/0]}not assessed
 posterior tibial:
 {FLD:CHECK [X/0]}sharp systolic upstroke
-{FLD:CHECK [X/0]}delayed sytolic upstroke
+{FLD:CHECK [X/0]}delayed systolic upstroke
 {FLD:CHECK [X/0]}monophasic
 {FLD:CHECK [X/0]}absent
 {FLD:CHECK [X/0]}not assessed
 fibular (peroneal), ant. communicating branch:
 {FLD:CHECK [X/0]}sharp systolic upstroke
-{FLD:CHECK [X/0]}delayed sytolic upstroke
+{FLD:CHECK [X/0]}delayed systolic upstroke
 {FLD:CHECK [X/0]}monophasic
 {FLD:CHECK [X/0]}absent
 {FLD:CHECK [X/0]}not assessed
@@ -289,9 +289,9 @@ done for peripheral vascular pathologies is:
 
 1. aspirin 81mg daily?  {FLD:NO/YES,}.
 2. clopidogrel (Plavix)? {FLD:NO/YES,} 75mg daily for a duration of {FLD:TEXT (1-15 CHAR)}.
-3. rivaroxaban (Xarelto) 2.5mg BID. {FLD:NO/YES,} NOTE: This dosing is based on lowered cardiovascular and limb events in in the VOYAGER trial. It is 
+3. rivaroxaban (Xarelto) 2.5mg BID. {FLD:NO/YES,} NOTE: This dosing is based on lowered cardiovascular and limb events in the VOYAGER trial. It is 
 a low dose and is NOT considered therapeutic anticoagulation.  
-4. Other antiplatelets or antiplatelets, with dosage, duration, and indication here:
+4. Other antiplatelets or anticoagulants, with dosage, duration, and indication here:
 {FLD:TEXT 3 LINES}
 
 
@@ -415,7 +415,7 @@ Creatinine and BUN:
 |LR CREATININE 1Y NULL|
 |LR UREA NITROGEN 1Y NULL|
 
-Brain naturetic peptide (BNP):
+Brain natriuretic peptide (BNP):
 |LR BNP 6M NULL|
 
 Other electrolytes/minerals from serum biochemistry:

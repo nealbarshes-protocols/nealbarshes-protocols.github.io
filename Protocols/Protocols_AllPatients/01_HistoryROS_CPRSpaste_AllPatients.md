@@ -1,7 +1,7 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-YPLVGC5FDP"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());
 gtag('config', 'G-YPLVGC5FDP'); </script>
 
-This is intended to streamline the recording of a patient's responses on a printed [review of systems questionnaire](http://nealbarshes.github.io/Team/Protocols_AllPatients/01_HistoryROS_AllPatients.pdf).
+This is intended to streamline the recording of a patient's responses on a printed [review of systems questionnaire](https://nealbarshes-protocols.github.io/Protocols/Protocols_AllPatients/01_HistoryROS_AllPatients.pdf).
 
 ### Copy everything below here and mark the "X" responses entered by the patient:
 
@@ -42,9 +42,9 @@ Have you had these medical conditions or procedures?
 27. _____ Hernia surgery	
 
 
-Have you these problems in the past three months? 
+Have you had these problems in the past three months? 
 28. _____ Chest pain or chest tightness
-29. _____ Difficulty breathing when laying flat
+29. _____ Difficulty breathing when lying flat
 30. _____ Difficulty breathing when sitting upright
 31. _____ Difficulty breathing with slow walking
 32. _____ Leg muscle cramping with walking

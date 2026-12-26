@@ -16,7 +16,7 @@ nav_order: 1
 | [low blood pressure, chest pain, short of breath](#hypotension-chest-pain-or-shortness-of-breath) | [abnormal troponin or EKG](#abnormal-troponins-or-abnormal-ekg) |
 | [hyperkalemia](#hyperkalemia) | [anemia](#anemia-hemoglobin-11-gdl), [hyponatremia](#hyponatremia) |
 
-There are no written steps yet for **other post-operative hematomas** (urgent), **acute kidney injury** or **urinary retention**. See the patient and call the senior resident.
+There are no written steps yet for **other post-operative hematomas** (urgent), **acute kidney injury** or **urinary retention** (no urine output for 6+ hours). See the patient and call the senior resident.
 
 <hr>
 
@@ -89,6 +89,11 @@ Consult cardiology or vascular medicine for:
 
 ## Anemia (hemoglobin <11 g/dL)
 Discuss RBC transfusion with the staff surgeon.
+
+Consider IV iron if any of these is present:
+- transferrin saturation (TSAT) <15% (more predictive of benefits of IV iron than serum ferritin)
+- TSAT <20%
+- ferritin <100 mcg/L
 
 ## Hyponatremia
 Look for and treat sources of infection.

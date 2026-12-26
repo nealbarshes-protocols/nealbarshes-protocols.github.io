@@ -46,7 +46,7 @@ Here's a brief (3 minute 19 second) video primer on avoiding common errors in us
 
 ## 4. Completing Encounter Information
 
-Here's video primer (6 minute 47 second) on completing encounter information:
+Here's a video primer (6 minute 47 second) on completing encounter information:
 <p>
   <a href="https://youtu.be/aqWevnEGwDY" title="YouTube Primer on Encounter Information">
     <img src="https://nealbarshes-protocols.github.io/assets/Thumbnail_Encounters.png" alt="YouTube" />

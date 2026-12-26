@@ -26,25 +26,25 @@ Include diagnosis and surgery date
 # Life-Sustaining Treatment (LST) notes
 Only needed if:
 1. There is NONE in the chart (easily found by clicking on the "Postings" box in the top right corner of CPRS).
-2. The patients expressed a desire to change preferences from what is already documented.
+2. The patient has expressed a desire to change preferences from what is already documented.
 
 <hr>
 
 # iMed Consents 
-Please the procedures cover AT LEAST the procedures that are listed on ORC. 
+Please ensure the consent covers AT LEAST the procedures that are listed on ORC. 
 <ol>
   <li>Include any relevant possibles:</li>
   <ul>
     <li>Surgical bypass: possible completion angiogram with peripheral intervention.</li>
     <li>AV graft: possible AV fistula.</li>
     <li>AV fistula: possible AV graft ONLY if E.S.R.D., not if CKD5.</li>
-    <li>vein ablation: possible laser ablation, possible radiofrequency ablation, possible schlerotherapy, possible stab phlebectomies.</li>
+    <li>vein ablation: possible laser ablation, possible radiofrequency ablation, possible sclerotherapy, possible stab phlebectomies.</li>
   </ul>
 
 <p style="color:green"><b>DO / ALWAYS:</b></p>
 
   <li>Include names of all five staff surgeons.</li>
-  <li><b><u>ALWAYS</u></b> select "anesthesia practicioner will be present ..."</li>
+  <li><b><u>ALWAYS</u></b> select "anesthesia practitioner will be present ..."</li>
   <li>SPELL OUT any/all anatomic locations without abbreviating. For limbs, this means "left" or "right" and "foot", "calf", "heel", "lower extremity", or other anatomic descriptor. For digits, i.e. toes, SPECIFY WHICH: "Left first and second toes", for example.</li>
   <li>Discuss "YES. The patient (or surrogate) consents for the use of blood products" for <i>all</i> cases. </li>
   <li>Select "Vendor will be present ..." for peripheral endovascular, EVAR and TCAR cases.</li>
@@ -78,14 +78,14 @@ Select Surgery Orders.
 Select –Imaging Contrast Sensitivity/ Allergy  
 “Click here --- to order Prednisone and Benadryl”. This will auto populate:
 1. Prednisone 50 mg PO 13 hours before contrast dose.
-2. Prednisone 50 mg at 6 hours before contrast dose.
+2. Prednisone 50 mg at 7 hours before contrast dose.
 3. Prednisone 50 mg 1 hour before contrast dose.
 4. Plus Benadryl 50 mg PO (outpatients) or IV (inpatients) one hour before contrast dose.
 
 
 #### Pre-hydration before contrast for advanced CKD:
 This applies to patients that have an estimated GFR of 30 mL/min or lower:
-Pre-admission for normal saline, vitamin C 1gm PO BID.
+Pre-admission for normal saline.
 
 
 ### Our team's color coding on ORC:

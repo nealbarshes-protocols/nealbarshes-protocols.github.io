@@ -1,6 +1,6 @@
 Show ^ Title ^ Vascular Surgery Chart Review   
 
-Show ^Text ^Note: This is bottom-up chart review, intended to a complement top-down problem-focused scripts(ex. limb salvage script) by identifying health problems that are: (1) not yet identified by the provider; and (2) potentially-relevant to vascular health outcomes.
+Show ^Text ^Note: This is bottom-up chart review, intended to complement top-down problem-focused scripts (e.g., limb salvage script) by identifying health problems that are: (1) not yet identified by the provider; and (2) potentially relevant to vascular health outcomes.
 
 Show ^Text ^
 Show ^ Heading ^ Age  
@@ -89,7 +89,7 @@ Show ^II ^_CT ANGIO NECK  ^Count=1
 Show ^II ^Carotid          
 
 Show ^ Text ^
-Show ^Text ^Risk Factors: 2% if none, 67% if four [Jacobowitz GR, et al, J Vasc Surg 2003; 38:705]
+Show ^Text ^Carotid disease risk factors
 Show ^ Text ^
 Show ^ Text ^ 1. Tobacco use
 {Tobacco use}
