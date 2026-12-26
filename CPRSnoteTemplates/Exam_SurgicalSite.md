@@ -1,5 +1,5 @@
-Exam (inspection and palpation) of surgical Site, location = {FLD:TEXT (1-40 
-CHAR)}
+Exam (inspection and palpation) of surgical Site, 
+location = {FLD:TEXT (1-40 CHAR)}
 
 {FLD:CHECK [X/0]} intact without gross dehiscence. 
 {FLD:CHECK [X/0]} surrounding erythema

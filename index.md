@@ -14,6 +14,11 @@ gtag('config', 'G-YPLVGC5FDP'); </script>
 
 This website is a directory for our team's clinical protocols and other resources for clinical use.
 
+**Start here:**
+- [**On-call problems**](https://nealbarshes-protocols.github.io/Workflows/OnCall.html): a patient has a new problem
+- [**Notes and orders**](https://nealbarshes-protocols.github.io/NotesAndOrders.html): every CPRS template, order set and discharge instruction
+- [**Consults**](https://nealbarshes-protocols.github.io/Workflows/Consults.html): a new consult, or a follow-up visit
+
 | <b>Core resources for our team:</b> |
 |:---|
 |Note: Intranet / VA computers only|
