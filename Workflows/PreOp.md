@@ -14,7 +14,7 @@ Use it for **every** operation. Then add the items for the specific operation:
 | **leg bypass** | [consent choices and checklist items](https://nealbarshes-protocols.github.io/Protocols/Protocols_LowerExtPAD/05_PreOpChecklist_LegBypass) |
 | **leg amputation** | [checklist items](https://nealbarshes-protocols.github.io/Protocols/Protocols_LowerExtAmp/05_PreOpChecklist_LegAmp) |
 | **dialysis access** | [consent choices](https://nealbarshes-protocols.github.io/Protocols/Protocols_DialysisAccess/05_DialysisAccess_PreOp_iMed.md) |
-| **varicose veins** | [consent choices](https://nealbarshes-protocols.github.io/Protocols/Protocols_Venous/05_PreOp_iMedConsent) |
+| **varicose veins** | [consent choices](https://nealbarshes-protocols.github.io/Protocols/Protocols_Venous/#before-the-procedure-imed-consent) |
 
 <hr>
 
