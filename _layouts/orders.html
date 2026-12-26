@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }}</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YPLVGC5FDP"></script>
+<script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-YPLVGC5FDP');</script>
+<style>
+body { margin: 0; padding: 16px; background: #fff; color: #000; font: 14px/1.45 Consolas, Menlo, "Liberation Mono", monospace; }
+main { width: calc(79ch + 16px); max-width: 100%; }
+.help { color: #595959; }
+.help b, .add, .add a { color: #2F5496; }
+h2 { font: inherit; font-weight: bold; margin: 0; border-top: 1px solid #000; padding: 8px 0; }
+blockquote { margin: 0 0 26px; border-left: 3px solid #000; padding-left: 12px; }
+blockquote > div + div { margin-top: 10px; }
+.line { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0 0 5px; }
+.line.item { padding-left: 4ch; text-indent: -4ch; }
+.paste { background: #f0f0f0; padding: 1px 3px; }
+button { font: inherit; font-size: 12px; text-indent: 0; color: #000; background: #fff; border: 1px solid #000; padding: 1px 8px; margin: 1px 4px; cursor: pointer; }
+button:hover, button:focus-visible { background: #000; color: #fff; }
+</style>
+</head>
+<body>
+<main>
+<div class="help">
+<p>{{ page.title }}{% if page.changes %}<br>Black: standard orders for all patients. <b>Blue: added or changed for {{ page.procedure }}.</b>{% endif %}<br>Each button copies the shaded text before it, to paste into a text order or "Comments".</p>
+</div>
+{%- for s in site.data.standard_orders %}
+<h2{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>{{ s.title | escape }}</h2>
+<blockquote>
+{%- for p in s.parts -%}
+{%- assign c = page.changes[p.id] -%}
+{%- if c.replace %}
+<div class="add" data-text><span class="help">(replaces the standard)</span>
+{{ c.replace | strip | escape }}</div>
+{%- else %}
+<div data-text>{{ p.text | strip | escape }}</div>
+{%- endif -%}
+{%- if c.add %}
+<div class="add" data-text>{{ c.add | strip | escape }}</div>
+{%- endif -%}
+{%- endfor %}
+</blockquote>
+{%- endfor %}
+</main>
+<script>
+var today = new Date().toLocaleDateString('en-US', { weekday: 'long', month: 'numeric', day: 'numeric', year: 'numeric' });
+document.querySelectorAll('[data-text]').forEach(function (block) {
+  var lines = block.textContent.split('\n');
+  block.textContent = '';
+  lines.forEach(function (text) {
+    if (!text.trim()) return;
+    var row = document.createElement('div');
+    row.className = 'line' + (/^(\d+\.|-) /.test(text) ? ' item' : '') + (text === '(replaces the standard)' ? ' help' : '');
+    // [[text to paste]] gets a Copy button; [label](address) becomes a link
+    text.split(/(\[\[.*?\]\]|\[[^\]]+\]\(https?:[^)]+\))/).forEach(function (bit) {
+      var paste = bit.match(/^\[\[(.*)\]\]$/), link = bit.match(/^\[([^\]]+)\]\((https?:[^)]+)\)$/), el;
+      if (paste) {
+        el = document.createElement('span'); el.className = 'paste'; el.textContent = paste[1].replace('TODAY', today);
+        row.appendChild(el); row.appendChild(copyButton(el));
+      } else if (link) {
+        el = document.createElement('a'); el.href = link[2]; el.textContent = link[1]; row.appendChild(el);
+      } else row.appendChild(document.createTextNode(bit));
+    });
+    block.appendChild(row);
+  });
+});
+if (location.hash) { var target = document.getElementById(location.hash.slice(1)); if (target) target.scrollIntoView(); }
+function copyButton(el) {
+  var b = document.createElement('button');
+  b.type = 'button'; b.textContent = 'Copy'; b.setAttribute('aria-label', 'Copy: ' + el.textContent);
+  b.addEventListener('click', function () {
+    var s = el.textContent;
+    function done(ok) { b.textContent = ok ? 'Copied' : 'Select the text and press Ctrl+C'; setTimeout(function () { b.textContent = 'Copy'; }, 2500); }
+    function old() {
+      var t = document.createElement('textarea'); t.value = s; t.style.position = 'fixed'; t.style.opacity = '0';
+      document.body.appendChild(t); t.select(); var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) {}
+      t.remove(); b.focus(); done(ok);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(s).then(function () { done(true); }, old); else old();
+  });
+  return b;
+}
+</script>
+</body>
+</html>
