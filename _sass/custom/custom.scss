@@ -427,3 +427,23 @@ th {
 @media print {
   .checklist-bar { display: none; }
 }
+
+/* -----------------------------
+   Vein consent table: wide procedure column, narrow number and "List as"
+------------------------------ */
+
+.main-content table.consent-table th,
+.main-content table.consent-table td {
+  width: 6rem;
+  min-width: 0;
+}
+
+.main-content table.consent-table th:first-child,
+.main-content table.consent-table td:first-child {
+  width: 2.5rem;
+}
+
+.main-content table.consent-table th:nth-child(2),
+.main-content table.consent-table td:nth-child(2) {
+  width: auto;
+}
