@@ -1,0 +1,12 @@
+---
+title: Page not found
+nav_exclude: true
+search_exclude: true
+permalink: /404.html
+---
+<script>
+// Older links to pages that used to be raw text end in ".md". Send them to the web page.
+if (/\.md$/.test(location.pathname)) location.replace(location.pathname.replace(/\.md$/, '') + location.hash);
+</script>
+<h1>Page not found</h1>
+<p>Try the search box above, or go back to <a href="https://nealbarshes-protocols.github.io/">Home</a>.</p>

@@ -18,4 +18,4 @@ gtag('config', 'G-YPLVGC5FDP'); </script>
 
 **After the procedure.** There are **no post-op orders**. Per guideline updates, we no longer order a unilateral leg ultrasound at about 1 week.
 
-**Going home.** Use the [vein ablation discharge instructions](https://nealbarshes-protocols.github.io/Protocols/Protocols_Venous/10_DischargeInstructions_VenousAblation.md).
+**Going home.** Use the [vein ablation discharge instructions](https://nealbarshes-protocols.github.io/Protocols/Protocols_Venous/10_DischargeInstructions_VenousAblation).

@@ -5,6 +5,16 @@ nav_order: 4
 ---
 
 ## [Pre-op checklist](http://nealbarshes-protocols.github.io/Protocols/Protocols_AllPatients/05_PreOpChecklist_AllPatients.md) 
+Use it for **every** operation. Then add the items for the specific operation:
+
+| Operation | Add |
+| --- | --- |
+| **carotid** endarterectomy or TCAR | [checklist items](https://nealbarshes-protocols.github.io/Protocols/Protocols_Carotid/05_PreOpChecklist_CEA-TCAR) |
+| **Barostim** | [checklist items](https://nealbarshes-protocols.github.io/Protocols/Protocols_Carotid/05_PreOpChecklist_Barostim) |
+| **leg bypass** | [consent choices and checklist items](https://nealbarshes-protocols.github.io/Protocols/Protocols_LowerExtPAD/05_PreOpChecklist_LegBypass) |
+| **leg amputation** | [checklist items](https://nealbarshes-protocols.github.io/Protocols/Protocols_LowerExtAmp/05_PreOpChecklist_LegAmp) |
+| **dialysis access** | [consent choices](https://nealbarshes-protocols.github.io/Protocols/Protocols_DialysisAccess/05_DialysisAccess_PreOp_iMed.md) |
+| **varicose veins** | [consent choices](https://nealbarshes-protocols.github.io/Protocols/Protocols_Venous/05_PreOp_iMedConsent) |
 
 <hr>
 

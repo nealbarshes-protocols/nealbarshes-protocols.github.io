@@ -19,6 +19,15 @@ Prior to rooming, one of the 5C surgery clinic nurses will give new patients and
 3. For most pre-op and initial patients (except dialysis access, veins): recommend a vascular medicine walk-in appointment to optimize management of cardiovascular risk factors, diabetes and other medical conditions. If the patient is interested, enter a consult (Orders/Consults/Medicine/Vascular Medicine) and tell the patient to check back in at the 5C front at 1pm.
 
 
+**To add to your note:**
+
+| To record... | Use |
+| --- | --- |
+| **pulses** and Doppler signals | [vascular exam](https://nealbarshes-protocols.github.io/CPRSnoteTemplates/Exam_VascularLowerExt.md) |
+| an **incision** or other surgical site | [surgical site exam](https://nealbarshes-protocols.github.io/CPRSnoteTemplates/Exam_SurgicalSite.md) |
+| the **antiplatelet or anticoagulant** plan | [antiplatelet-anticoagulant plan](https://nealbarshes-protocols.github.io/CPRSnoteTemplates/AP_AntiplateletAnticoagulant.md) |
+
+
 ## Follow-up:
 Order a follow-up ("return to clinic") appointment: Orders tab --> "Return to Clinic Main Menu":
 

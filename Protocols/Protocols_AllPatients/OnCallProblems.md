@@ -1,7 +1,8 @@
 ---
 title: on-call problems
-parent: WORKFLOWS
-nav_order: 2
+parent: "*1. all patient default"
+grand_parent: MANAGEMENT
+nav_order: 1
 ---
 
 # On-call problems
@@ -99,4 +100,3 @@ Look for and treat sources of infection.
 - **Emergency operation:** [Emergency Surgery Protocol](https://nealbarshes-protocols.github.io/assets/MEDVAMC_OCL_2025_SOP_112-066_PostingEmergencySurgicalProcedureOnCall.pdf)
 - **Needlestick:** [what to do](https://nealbarshes-protocols.github.io/ContingencyPlans/Needlestick/)
 - **Phone numbers:** [directory](https://nealbarshes-protocols.github.io/assets/VascularTeam_PhoneDirectory.pdf)
-- **Notes and orders:** [every template on one page](https://nealbarshes-protocols.github.io/NotesAndOrders.html)

@@ -14,6 +14,6 @@ gtag('config', 'G-YPLVGC5FDP'); </script>
 
 **After the operation.** Enter the [**carotid post-op orders**](https://nealbarshes-protocols.github.io/Protocols/Protocols_Carotid/06_PostOpOrders_Carotid).
 
-**If something goes wrong.** Go straight to [**neck hematoma**](https://nealbarshes-protocols.github.io/Workflows/OnCall.html#neck-hematoma-after-carotid-surgery) or [**headache**](https://nealbarshes-protocols.github.io/Workflows/OnCall.html#headache-after-carotid-surgery).
+**If something goes wrong.** Go straight to [**neck hematoma**](https://nealbarshes-protocols.github.io/Protocols/Protocols_AllPatients/OnCallProblems.html#neck-hematoma-after-carotid-surgery) or [**headache**](https://nealbarshes-protocols.github.io/Protocols/Protocols_AllPatients/OnCallProblems.html#headache-after-carotid-surgery).
 
-**Going home.** Use the [carotid discharge instructions](https://nealbarshes-protocols.github.io/Protocols/Protocols_Carotid/10_DischargeInstructions_Carotid.md).
+**Going home.** Use the [carotid discharge instructions](https://nealbarshes-protocols.github.io/Protocols/Protocols_Carotid/10_DischargeInstructions_Carotid).

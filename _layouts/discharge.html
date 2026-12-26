@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }}</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YPLVGC5FDP"></script>
+<script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-YPLVGC5FDP');</script>
+<style>
+body { margin: 0; padding: 16px; background: #fff; color: #000; font: 14px/1.45 Consolas, Menlo, "Liberation Mono", monospace; }
+main { max-width: 80ch; }
+.help { color: #595959; user-select: none; -webkit-user-select: none; }
+.help b, .add { color: #2F5496; }
+.text { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0 0 30px; }
+.add { border-left: 3px solid #2F5496; padding-left: 9px; margin: 14px 0 14px -12px; }
+.text > :first-child { margin-top: 0; }
+button { font: inherit; color: #000; background: #fff; border: 1px solid #000; padding: 2px 10px; cursor: pointer; }
+button:hover, button:focus-visible { background: #000; color: #fff; }
+.bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; align-items: center; border-top: 1px solid #000; padding: 8px 0; margin-bottom: 8px; }
+</style>
+</head>
+<body>
+<main>
+<div class="help">
+<p>{{ page.title }}{% if page.additions %}<br>Black: standard text for all patients. <b>Blue: added for {{ page.procedure }}.</b>{% endif %}<br>Colors and gray notes are not copied. Fill in or delete anything in [brackets].</p>
+</div>
+{%- capture diet %}{% include discharge_diet.txt %}{% endcapture -%}
+{%- capture followup %}{% include discharge_followup.txt %}{% endcapture -%}
+{%- assign a = page.additions -%}
+{%- if a.medications %}
+<div class="bar help"><span>Add to "DISCHARGE MEDICATIONS"</span><button type="button">Copy</button></div>
+<div class="text"><div class="add">{{ a.medications | strip | escape }}</div></div>
+{%- endif %}
+{%- if a.activity %}
+<div class="bar help"><span>Add to "PHYSICAL ACTIVITY"</span><button type="button">Copy</button></div>
+<div class="text"><div class="add">{{ a.activity | strip | escape }}</div></div>
+{%- endif %}
+<div class="bar help"><span>Replace "DIETARY INSTRUCTIONS"</span><button type="button">Copy</button></div>
+<div class="text"><div>{{ diet | strip | escape }}</div>{% if a.diet %}<div class="add">{{ a.diet | strip | escape }}</div>{% endif %}</div>
+<div class="bar help"><span>Replace "RESOURCES/FOLLOW-UP CARE"</span><button type="button">Copy</button></div>
+<div class="text">{% if a.followup %}<div class="add">{{ a.followup | strip | escape }}</div>{% endif %}<div>{{ followup | strip | escape }}</div></div>
+</main>
+<script>
+document.querySelectorAll('button').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var parts = b.parentNode.nextElementSibling.children;
+    var s = Array.prototype.map.call(parts, function (d) { return d.textContent; }).join('\n\n').replace(/\r?\n/g, '\r\n');
+    function done(ok) { b.textContent = ok ? 'Copied' : 'Select the text and press Ctrl+C'; setTimeout(function () { b.textContent = 'Copy'; }, 2500); }
+    function old() {
+      var t = document.createElement('textarea'); t.value = s; t.style.position = 'fixed'; t.style.opacity = '0';
+      document.body.appendChild(t); t.select(); var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) {}
+      t.remove(); b.focus(); done(ok);
+    }
+    if (navigator.clipboard) navigator.clipboard.writeText(s).then(function () { done(true); }, old); else old();
+  });
+});
+</script>
+</body>
+</html>

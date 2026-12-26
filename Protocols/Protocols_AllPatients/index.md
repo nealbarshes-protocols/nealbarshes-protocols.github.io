@@ -3,6 +3,7 @@ title: "*1. all patient default"
 layout: default
 parent: MANAGEMENT
 nav_order: 1
+has_toc: false
 ---
 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-YPLVGC5FDP"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());
@@ -22,8 +23,8 @@ gtag('config', 'G-YPLVGC5FDP'); </script>
 |05 | [Pre-op checklist](http://nealbarshes-protocols.github.io/Protocols/Protocols_AllPatients/05_PreOpChecklist_AllPatients.md) |
 |06 | [<b>Post-op orders</b>](http://nealbarshes-protocols.github.io/Protocols/Protocols_AllPatients/07_PostOpOrders_AllPatients) |
 |07 | [<b>Inpatient SOAP note template</b>](http://nealbarshes-protocols.github.io/Protocols/Protocols_AllPatients/08_InpatientProgressNote_AllPatients.md) |
-|08 | [Post-op problems: on-call page](https://nealbarshes-protocols.github.io/Workflows/OnCall.html) |
-|10 | [Patient discharge instructions](http://nealbarshes-protocols.github.io/Protocols/Protocols_AllPatients/10_DischargeInstructions_AllPatients.md) |
+|08 | [<b>On-call problems</b>](https://nealbarshes-protocols.github.io/Protocols/Protocols_AllPatients/OnCallProblems.html) |
+|10 | [Patient discharge instructions](http://nealbarshes-protocols.github.io/Protocols/Protocols_AllPatients/10_DischargeInstructions_AllPatients) |
 
 
 ![team logo](https://nealbarshes-protocols.github.io/assets/DeBakeyDecal_400px.png)
