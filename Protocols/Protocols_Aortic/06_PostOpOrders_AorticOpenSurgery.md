@@ -4,7 +4,7 @@ nav_exclude: true
 
 
 ## Preoperative Considerations
-1. Hold any anti-platelet other than aspirin 7 days prior to surgery; hold warfarin 5 days prior, DOACs 2 days prior
+1. Hold any anti-platelet other than aspirin 7 days prior to surgery; hold warfarin 5 days prior. For DOAC interruption and resumption, use the [drug-, renal-function-, and bleeding-risk-specific timing reference](../Protocols_AllPatients/PreOp_DOACTiming.html). If epidural or other neuraxial anesthesia is planned, obtain the anesthesia team's drug- and dose-specific plan, including catheter removal and subsequent dosing, instead of using the generic DOAC table.
 2. Avoid overnight fasting-- No solid food x 6hrs prior to surgery; clear liquid diet until 2 hours prior
 3. Plan for epidural analgesia as part of a multi-modal anti-nociceptive protocol
 4. Pre-operative Labs: CBC, Basic metabolic panel, PT/PTT/INR and B-type natriuretic peptide (BNP)  
@@ -28,7 +28,7 @@ SICU admission with "SICU Mandatory Orders" order set
 ### Fluid management  
 1. Confirm amount of IVF given intraoperatively by anesthesia team to estimate fluid balance and to guide ongoing resuscitation/diuresis
 2. Normal saline or lactated ringers 75cc/hr x 12hr (no more than 1.5L/day)
-3. FFP and/or pRBC if uop < 0.5cc/hr or hypotension (MAP < 65)
+3. FFP and/or pRBC if UOP <0.5 mL/kg/hr or hypotension (MAP < 65)
 4. Foley and strict I’s & Os at least q2h x 24hr  
 
 ### Diet & Bowel Regimen, at discretion of attending surgeon  
@@ -38,7 +38,7 @@ Considerations:
 
 ### Medications
 1. T6-9 epidural analgesia  
-2. the [team's multimodal pain regimen](https://github.com/nealbarshes/nealbarshes.github.io/blob/main/Team/Protocols_AllPatients/07_PostOpOrders_AllPatients/index.md#debakey-vascular-multimodal-pain-regimen)  
+2. the [team's multimodal pain regimen](https://nealbarshes-protocols.github.io/Protocols/Protocols_AllPatients/07_PostOpOrders_AllPatients/#debakey-vascular-multimodal-pain-regimen)  
 3. Glycemic control, applicable for BOTH diabetic and non-diabetic patient
 4. Sliding scale to maintain glucose level < 180mg/dL
 5. VTE Prophylaxis
@@ -49,14 +49,14 @@ Considerations:
 1. CBC, BMP, PT/PTT/INR immediately post-op  
 
 ## POD1 (additional orders):  
-1. Continued SICU vs tranfer to 5A: Decision made in pm, pending patient status  
+1. Continued SICU vs transfer to 5A: Decision made in pm, pending patient status  
 2. Laboratory evaluation: CBC and BMP in AM of POD #2
 3. Epidural management per anesthesia protocol
 4. Activity: Out of bed by 9am, ambulate TID
 5. Physical therapy consultation
 6. Text order: “Keep overhead lights on and curtains open during daytime hours (7a-9p)
 7. Discontinue continuous IVF infusion by noon
-8. Remove foley catheter by noon if creatinine stable and uop adequate
+8. Remove foley catheter by noon if creatinine stable and UOP adequate
 9. Wean supplemental O2 to patient’s baseline for oxygen saturation > 90%
 10. Incentive spirometry x10 repetitions q2h
 11. Diet & Bowel Regimen, at discretion of attending surgeon. Consider: Advancement to solid diet;

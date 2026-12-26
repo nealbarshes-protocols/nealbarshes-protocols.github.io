@@ -7,7 +7,7 @@ nav_order: 3
 ## Expectations for ALL consults:
 1. Team/individual requesting consultation or clinical input enters in a CPRS consult for our team. We don't do "curbsides".
 2. See and evaluate the patient before discussing with the on-call staff surgeon (found on the [schedule](https://dvagov-my.sharepoint.com/:x:/g/personal/neal_barshes_va_gov/ESRAqVRn2DBIjt3UjByYPWoBuwdnmQ7z4zldQHDqAxmKWQ?e=spYbAW)).
-3. Consult note using this [consult note template](https://nealbarshes-protocols.github.io/CPRSnoteTemplates/ConsultInpatient.md) is written by the level-appropriate trainee who sees, evaluates and discusses the consult with the on-call staff surgeon . This level-appropriate trainee will typically be the **on-call senior resident**, with exceptions for consults that can be seen by the night float intern. This note should have the "Vascular Surgery Note"; it should not be an OCL History/Physical. For later visits during the same admission, use the [consult follow-up note template](https://nealbarshes-protocols.github.io/CPRSnoteTemplates/ConsultInpatient_FollowUp.md).
+3. Consult note using this [consult note template](https://nealbarshes-protocols.github.io/CPRSnoteTemplates/ConsultInpatient.md) is written by the level-appropriate trainee who sees, evaluates and discusses the consult with the on-call staff surgeon. This level-appropriate trainee will typically be the **on-call senior resident**, with exceptions for consults that can be seen by the night float intern. This note should have the "Vascular Surgery Note"; it should not be an OCL History/Physical. For later visits during the same admission, use the [consult follow-up note template](https://nealbarshes-protocols.github.io/CPRSnoteTemplates/ConsultInpatient_FollowUp.md).
 4. Add on-call staff surgeon and consulting individual as co-signers on your note.
 5. Call consulting individual or member of team requesting consultation to discuss findings and recommendations.
 6. Add patient information on the "Consults" tab of the [inpatient list](https://dvagov-my.sharepoint.com/:x:/g/personal/neal_barshes_va_gov/ET6QmP7q2EhNgUnzmBfik5kB5QQhS9TTqMkWnsGOlgbreg?e=1E1lkR).  
@@ -17,7 +17,7 @@ nav_order: 3
 ## Checklist for the INITIAL INPATIENT consults
 This workflow applies to patients who are **currently admitted** to another inpatient team **_AND_ have an inpatient bed**. 
 
-1.. Start a consult note by clicking on patient's location (to the right of name), select "New Encounter", then find and select "**HOU VAS INPT ENCS PRV**". 
+1. Start a consult note by clicking on patient's location (to the right of name), select "New Encounter", then find and select "**HOU VAS INPT ENCS PRV**". 
 2. Complete the encounter information for the consult note, starting with _visit type_, Type of Visit = "**CONSULTATIONS-INPT**". Section name will typically be "**Mod MDM or 60+ min 99254**", or "**High MDM or 80+ min 99255**"
 3. Make a Service Connected choice: Yes/No. For vascular problems, always "No" for Agent Orange and Military Sexual Trauma.
 4. Add the on-call staff surgeon to the providers and designate him/her as "Primary".
@@ -56,7 +56,7 @@ If night or weekends, follow this ["Emergency Surgery Protocol"](https://nealbar
 <hr>
 
 ## OUTPATIENT consults
-This pertains to mainly to E.R. patients not yet admitted or at least assigned inpatient location. It would also apply to outpatient consults seen in the hospital building (ex. ECL Wound Care clinic).
+This pertains mainly to E.R. patients not yet admitted or at least assigned inpatient location. It would also apply to outpatient consults seen in the hospital building (ex. ECL Wound Care clinic).
 
 Per hospital policy, ER consults must be **seen within 30 mins** and have **written plans** (note or admission orders) within **120 minutes**.
 
@@ -99,8 +99,8 @@ Our team -- and all other teams that take call -- should be re-consulted for any
 
 1.	Unhealed ulcers previously managed, co-managed or evaluated by a MEDVAMC surgical team (vascular surgery, podiatric surgery, orthopedic surgery, or general surgery) should be managed by **same** MEDVAMC surgical team, regardless of the duration of the ulcer.
 2.	Ulcers that have **recurred** at a site previously managed, co-managed or evaluated by a MEDVAMC surgical team (vascular surgery, podiatric surgery, orthopedic surgery, or general surgery) should be managed by the same MEDVAMC surgical team, regardless of the duration of the ulcer.
-3.	Foot infections that are **at or contiguous** to a site previously managed, co-managed or evaluated by a MEDVAMC surgical team (vascular surgery, podiatric surgery, orthopedic surgery, or general surgery) should managed by the same MEDVAMC surgical team.
-4.	New foot ulcers -- with or without infection – that occurs **during treatment of a foot ulcer or infection** in the aforementioned categories (1-3, above) should also be managed by the same MEDVAMC surgical team. (This would prevent the seemingly-awkward situation of two teams managing different feet or two ulcers on the same foot). 
+3.	Foot infections that are **at or contiguous** to a site previously managed, co-managed or evaluated by a MEDVAMC surgical team (vascular surgery, podiatric surgery, orthopedic surgery, or general surgery) should be managed by the same MEDVAMC surgical team.
+4.	New foot ulcers -- with or without infection – that occur **during treatment of a foot ulcer or infection** in the aforementioned categories (1-3, above) should also be managed by the same MEDVAMC surgical team. (This would prevent the seemingly-awkward situation of two teams managing different feet or two ulcers on the same foot). 
 5.	New foot ulcers – with or without infection – that are **not** at or contiguous to a site previously treated should be referred back to the MEDVAMC surgical team who previously managed the patient. A **staff surgeon** of that team who is on-call or familiar with the patient should have the right of refusal for further management of this patient. If refused, the management of the new foot ulcer should be done by the on-call foot team.
 
 

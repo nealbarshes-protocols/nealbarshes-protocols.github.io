@@ -13,11 +13,10 @@ NOTE: All of these should be seen by the senior resident. The on-call staff surg
 Order: 
 1. complete blood count (CBC) with differential: look for anemia
 2. basic metabolic profile (BMP)
-3. procalcintonin
-4. brain naturetic peptide (BNP)
+3. procalcitonin
+4. brain natriuretic peptide (BNP)
 5. chest x-ray: if general anesthesia or any respiratory symptoms or signs
 6. 12-lead EKG
-7. d
 EKG for MI: ST depressions or elevations.
 EKG for PE: tachycardia; inverted T waves in V2-V4 (right heart strain pattern); ST depressions; RBBB pattern.
 
@@ -26,7 +25,7 @@ EKG for PE: tachycardia; inverted T waves in V2-V4 (right heart strain pattern);
 
 
 ### hyperkalemia
-Order EKG and look for: peaked T waves, esp. V2 (sometimes higher than QRS). Increased PR interval (0.2s, or one big box. Widened QRS, leading to sine-wave and asystole. 
+Order EKG and look for: peaked T waves, esp. V2 (sometimes higher than QRS). Increased PR interval (0.2 s, or one big box). Widened QRS, leading to sine-wave and asystole. 
 
 
 
@@ -49,7 +48,7 @@ Look at the wound if >48 hours since surgery
 Order procalcitonin, urinalysis and CBC with differential for next lab draw.
 CXR if operation done under general anesthesia or any respiratory symptoms.
 
-### urinary retention: no urine output x6+ hours or 
+### urinary retention: no urine output x6+ hours
 
 
 
@@ -63,10 +62,10 @@ Consult cardiology or vascular medicine consult if:
 #3: any new findings on EKG.
 
 
-#### Anemia (hemoglobin <11%):
+#### Anemia (hemoglobin <11 g/dL):
 Discuss RBC transfusion with staff surgeon.
 
-Consider IV iron if trasferrin saturation (TSAT) <15% (more predictive of benefits of IV iron than serum ferritin); TSAT <20%, or ferritin >100 mcg/L.
+Consider IV iron if transferrin saturation (TSAT) <15% (more predictive of benefits of IV iron than serum ferritin); TSAT <20%, or ferritin <100 mcg/L.
 
 
 

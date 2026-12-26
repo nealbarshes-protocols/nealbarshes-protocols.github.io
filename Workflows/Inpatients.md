@@ -20,7 +20,7 @@ Prepare wound care bucket, including the following basics:
 1. 4×4s  
 2. ABD pads  
 3. Adaptic and Xeroform  
-4. Kerlix amd Webril
+4. Kerlix and Webril
 5. ACE wraps  
 6. Medipore tape
 7. suture removal kits
@@ -48,7 +48,7 @@ Iodosorb, Santyl and other solutions should NOT be in the bucket. They need to b
 
 Order Iodosorb and Dakin's under Medications. Then put in a text order to have it at the patient's bedside. 
 
-Please **DON'T** pan-lab everyone everyday. Daily BMPs for patients with ESRD or stage 5 CKD. For everyone else, CMP and CBC with differential twice a week: **Mondays** and **Thursdays** (i.e. ordered Sunday and Wednesday for draws the following morning).
+Please **DON'T** pan-lab everyone every day. Daily BMPs for patients with ESRD or stage 5 CKD. For everyone else, CMP and CBC with differential twice a week: **Mondays** and **Thursdays** (i.e. ordered Sunday and Wednesday for draws the following morning).
 
 
 When writing orders on medications you are unfamiliar with, use a pharmacy reference (ex. Epocrates or Lexicomp, which is through CPRS under "Tools") to ensure new or high-risk medication orders are without error. 
@@ -69,7 +69,7 @@ Use these note-writing templates for inpatient notes:
 | [progress note, main body](https://raw.githubusercontent.com/nealbarshes-protocols/nealbarshes-protocols.github.io/refs/heads/main/CPRSnoteTemplates/InpatientNote_Body.md) | dialog |  
 | [exam, surgical site](https://raw.githubusercontent.com/nealbarshes-protocols/nealbarshes-protocols.github.io/refs/heads/main/CPRSnoteTemplates/Exam_SurgicalSite.md) | dialog |  
 | [exam, vascular/pulse](https://raw.githubusercontent.com/nealbarshes-protocols/nealbarshes-protocols.github.io/refs/heads/main/CPRSnoteTemplates/Exam_VascularLowerExt.md) | dialog |  
-| [chart summary]([https://nealbarshes-protocols.github.io/_CPRSnoteTemplates/ChartSummary.md](https://raw.githubusercontent.com/nealbarshes-protocols/nealbarshes-protocols.github.io/refs/heads/main/CPRSnoteTemplates/ChartSummary.md)) | dialog |  
+| [chart summary](https://raw.githubusercontent.com/nealbarshes-protocols/nealbarshes-protocols.github.io/refs/heads/main/CPRSnoteTemplates/ChartSummary.md) | dialog |  
 | [assessment & plan, default](https://raw.githubusercontent.com/nealbarshes-protocols/nealbarshes-protocols.github.io/refs/heads/main/CPRSnoteTemplates/AP_Default.md) | dialog |  
 | [antiplatelet-anticoagulant plan](https://raw.githubusercontent.com/nealbarshes-protocols/nealbarshes-protocols.github.io/refs/heads/main/CPRSnoteTemplates/AP_AntiplateletAnticoagulant.md) | dialog |  
 

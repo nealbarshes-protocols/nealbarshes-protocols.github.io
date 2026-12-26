@@ -52,9 +52,9 @@ Our current recommended plan for antiplatelet and anticoagulant medications rela
 
 1. aspirin 81mg daily?  {FLD:NO/YES,}.
 2. clopidogrel (Plavix)? {FLD:NO/YES,} 75mg daily for a duration of {FLD:TEXT (1-15 CHAR)}.
-3. rivaroxaban (Xarelto) 2.5mg BID. {FLD:NO/YES,} NOTE: This dosing is based on lowered cardiovascular and limb events in in the VOYAGER trial. It is 
+3. rivaroxaban (Xarelto) 2.5mg BID. {FLD:NO/YES,} NOTE: This dosing is based on lowered cardiovascular and limb events in the VOYAGER trial. It is 
 a low dose and is NOT considered therapeutic anticoagulation.  
-4. Other antiplatelets or antiplatelets, with dosage, duration, and indication here:
+4. Other antiplatelets or anticoagulants, with dosage, duration, and indication here:
 {FLD:TEXT 3 LINES}
 
 
@@ -105,7 +105,7 @@ Neurological:
 {FLD:CHECK [X/0]}NEW focal neurological deficit
 
 Respiratory:
-{FLD:CHECK [X/0]}Not obviously dyspneic or tachynpeic
+{FLD:CHECK [X/0]}Not obviously dyspneic or tachypneic
 {FLD:CHECK [X/0]}Tachypneic and/or dyspneic
 
 Abdominal exam:
@@ -269,7 +269,7 @@ Creatinine and BUN:
 |LR CREATININE 1M NULL|
 |LR UREA NITROGEN 1M NULL|
 
-Brain naturetic peptide (BNP):
+Brain natriuretic peptide (BNP):
 |LR BNP 6M NULL|
 
 Other electrolytes/minerals from serum biochemistry:

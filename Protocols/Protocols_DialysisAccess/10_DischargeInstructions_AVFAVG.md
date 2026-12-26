@@ -12,15 +12,15 @@ PHYSICAL ACTIVITY:
     WEIGHT BEARING
       As tolerated
     LIFTING
-        : no lifting more than 5 pounds with left arm for one week.
+        : no lifting more than 5 pounds with the arm that had surgery for one week.
     WALKING
       As tolerated
     STANDING/MOBILITY
       As tolerated
     BATHING
-        : Leave dressing in place for 48 hours (two days). After removed,
-        ok to shower with incision open (uncovered). Do NOT submerge left
-        arm in water for two weeks.
+        : Leave dressing in place for 48 hours (two days). After it is removed,
+        ok to shower with incision open (uncovered). Do NOT submerge the arm
+        that had surgery in water for two weeks.
     SEXUAL ACTIVITY/SEXUAL INTERCOURSE
       As tolerated
     DRIVING (MOTOR VEHICLE OR OPERATE MACHINERY)
@@ -49,7 +49,7 @@ Follow advice given by your nephrology (kidney / renal) team. No new dietary res
 FOLLOW-UP CARE 	WITH THE SURGERY TEAM:
 =====================================
 
-Call if you notice any active bleeding; any severe arm swelling; any numbness, weakness of the pain in the hand on the side of surgery that persists beyond 24 hours; or any signs of infection (including redness, drainage from the incisions, fevers, chills, sweats, or nausea).
+Call if you notice any active bleeding; any severe arm swelling; any numbness, weakness, or pain in the hand on the side of surgery that persists beyond 24 hours; or any signs of infection (including redness, drainage from the incisions, fevers, chills, sweats, or nausea).
 
 If you need medical assistance or medical information prior to your
     next scheduled clinic visit, or if you have difficulty confirming your

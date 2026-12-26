@@ -35,19 +35,19 @@ posterior tibial:
 --INSONATION (Doppler)---------
 dorsalis pedis:
 {FLD:CHECK [X/0]}sharp systolic upstroke		
-{FLD:CHECK [X/0]}delayed sytolic upstroke
+{FLD:CHECK [X/0]}delayed systolic upstroke
 {FLD:CHECK [X/0]}monophasic
 {FLD:CHECK [X/0]}absent
 {FLD:CHECK [X/0]}not assessed
 posterior tibial:
 {FLD:CHECK [X/0]}sharp systolic upstroke
-{FLD:CHECK [X/0]}delayed sytolic upstroke
+{FLD:CHECK [X/0]}delayed systolic upstroke
 {FLD:CHECK [X/0]}monophasic
 {FLD:CHECK [X/0]}absent
 {FLD:CHECK [X/0]}not assessed
 fibular (peroneal), ant. communicating branch:
 {FLD:CHECK [X/0]}sharp systolic upstroke
-{FLD:CHECK [X/0]}delayed sytolic upstroke
+{FLD:CHECK [X/0]}delayed systolic upstroke
 {FLD:CHECK [X/0]}monophasic
 {FLD:CHECK [X/0]}absent
 {FLD:CHECK [X/0]}not assessed

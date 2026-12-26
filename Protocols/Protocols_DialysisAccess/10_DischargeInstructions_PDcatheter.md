@@ -6,10 +6,10 @@ Add to "MEDICATIONS" section:
 
 MEDICATIONS:
 
-Acetaminophen (generic equivalent of Tylenol or name-brand Tylenol) 500mg up to every 6 hours for mild to moderate pain. Tylenol #3 up to every four hours as needed for severe pain at the arm incision. Do not take more than 2 grams of acetaminophen (Tylenol) from this or other sources in a 24 hour period. Dispose of all unused prescription pain medication pills at CVS or Walgreens within one month of surgery.
+Acetaminophen (generic equivalent of Tylenol or name-brand Tylenol) 500mg up to every 6 hours for mild to moderate pain. Tylenol #3 up to every four hours as needed for severe pain at the catheter insertion site. Do not take more than 2 grams of acetaminophen (Tylenol) from this or other sources in a 24 hour period. Dispose of all unused prescription pain medication pills at CVS or Walgreens within one month of surgery.
 
 
-Acetaminophen (generic equivalent of Tylenol or name-brand Tylenol) 500mg up to every 6 hours for mild to moderate pain. Tramadol (new prescription added today) up to every four hours as needed for severe pain at the arm incision. Dispose of all unused prescription pain medication pills at CVS or Walgreens within one month of surgery.
+Acetaminophen (generic equivalent of Tylenol or name-brand Tylenol) 500mg up to every 6 hours for mild to moderate pain. Tramadol (new prescription added today) up to every four hours as needed for severe pain at the catheter insertion site. Dispose of all unused prescription pain medication pills at CVS or Walgreens within one month of surgery.
 
 
 Take docusate/senna tablet twice a day to prevent constipation. Constipation is common after operation, both because of the operation itself and also because of medications used for anesthesia.  Preventing constipation can help with pain control. 

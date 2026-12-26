@@ -34,7 +34,7 @@ Written by: Orders tab--> RTC Main Menu--> OCL Clinics --> Vascular
 
 | criteria | clinic heading |
 | --- | --- |
-| surgical incision or >8Fr sheath access (ex. pecutaneous EVAR) | HOU VAS SURGERY POST-OP 1653A |
+| surgical incision or >8Fr sheath access (e.g., percutaneous EVAR) | HOU VAS SURGERY POST-OP 1653A |
 | all other operations/procedures | HOU PHONE VASCULAR SURG |
 | has an OR date and needs pre-op prep | HOU VAS SURGERY PRE-OP 1652 |
 | patient known to us, no new operation, needs long-term follow-up | HOU VAS SURG SILVER 1658F |
