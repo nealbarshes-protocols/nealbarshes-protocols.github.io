@@ -4,12 +4,13 @@ title: "Discharge instructions: AV fistula or graft"
 nav_exclude: true
 procedure: AV fistula or graft
 additions:
-  medications: |
-    [Keep ONE of these two paragraphs and delete the other.]
-
-    [If Tylenol #3:] Acetaminophen (generic equivalent of Tylenol or name-brand Tylenol) 500mg up to every 6 hours for mild to moderate pain. Tylenol #3 up to every four hours as needed for severe pain at the arm incision. Do not take more than 2 grams of acetaminophen (Tylenol) from this or other sources in a 24 hour period. Dispose of all unused prescription pain medication pills at CVS or Walgreens within one month of surgery.
-
-    [If tramadol:] Acetaminophen (generic equivalent of Tylenol or name-brand Tylenol) 500mg up to every 6 hours for mild to moderate pain. Tramadol (new prescription added today) up to every four hours as needed for severe pain at the arm incision. Dispose of all unused prescription pain medication pills at CVS or Walgreens within one month of surgery.
+  medications_options:
+    - option: "Tylenol #3"
+      text: |
+        Acetaminophen (generic equivalent of Tylenol or name-brand Tylenol) 500mg up to every 6 hours for mild to moderate pain. Tylenol #3 up to every four hours as needed for severe pain at the arm incision. Do not take more than 2 grams of acetaminophen (Tylenol) from this or other sources in a 24 hour period. Dispose of all unused prescription pain medication pills at CVS or Walgreens within one month of surgery.
+    - option: "Tramadol"
+      text: |
+        Acetaminophen (generic equivalent of Tylenol or name-brand Tylenol) 500mg up to every 6 hours for mild to moderate pain. Tramadol (new prescription added today) up to every four hours as needed for severe pain at the arm incision. Dispose of all unused prescription pain medication pills at CVS or Walgreens within one month of surgery.
   activity: |
     WEIGHT BEARING
       As tolerated

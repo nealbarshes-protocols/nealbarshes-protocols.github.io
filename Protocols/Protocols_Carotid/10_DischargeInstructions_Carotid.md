@@ -6,8 +6,11 @@ procedure: carotid operations
 additions:
   medications: |
     Aspirin 81mg daily, atorvastatin 80mg daily.
-
-    [Only if a stent was placed:] Plavix 75mg daily for 6 months.
+  medications_options:
+    - option: "No stent"
+    - option: "Stent placed"
+      text: |
+        Plavix 75mg daily for 6 months.
   activity: |
     Can shower on the second day after surgery. No tub bathing until wound healed.
 
@@ -20,7 +23,10 @@ additions:
     Your follow-up appointment will be face to face in 2 weeks.
 
     You will have a surveillance carotid duplex (ultrasound) in 6 months.
-
-    [Only if symptomatic:] You will have outpatient physical and occupational therapy.
+  followup_options:
+    - option: "Asymptomatic"
+    - option: "Symptomatic: adds therapy"
+      text: |
+        You will have outpatient physical and occupational therapy.
 ---
 Discharge instructions after carotid endarterectomy (CEA), TCAR or carotid stent.
