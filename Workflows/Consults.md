@@ -7,7 +7,7 @@ nav_order: 3
 ## Expectations for ALL consults:
 1. Team/individual requesting consultation or clinical input enters in a CPRS consult for our team. We don't do "curbsides".
 2. See and evaluate the patient before discussing with the on-call staff surgeon (found on the [schedule](https://dvagov-my.sharepoint.com/:x:/g/personal/neal_barshes_va_gov/ESRAqVRn2DBIjt3UjByYPWoBuwdnmQ7z4zldQHDqAxmKWQ?e=spYbAW)).
-3. Consult note using this [consult note template](https://nealbarshes-protocols.github.io/CPRSnoteTemplates/ConsultInpatient.md) is written by the level-appropriate trainee who sees, evaluates and discusses the consult with the on-call staff surgeon . This level-appropriate trainee will typically be the **on-call senior resident**, with exceptions for consults that can be seen by the night float intern. This note should have the "Vascular Surgery Note"; it should not be an OCL History/Physical.
+3. Consult note using this [consult note template](https://nealbarshes-protocols.github.io/CPRSnoteTemplates/ConsultInpatient.md) is written by the level-appropriate trainee who sees, evaluates and discusses the consult with the on-call staff surgeon . This level-appropriate trainee will typically be the **on-call senior resident**, with exceptions for consults that can be seen by the night float intern. This note should have the "Vascular Surgery Note"; it should not be an OCL History/Physical. For later visits during the same admission, use the [consult follow-up note template](https://nealbarshes-protocols.github.io/CPRSnoteTemplates/ConsultInpatient_FollowUp.md).
 4. Add on-call staff surgeon and consulting individual as co-signers on your note.
 5. Call consulting individual or member of team requesting consultation to discuss findings and recommendations.
 6. Add patient information on the "Consults" tab of the [inpatient list](https://dvagov-my.sharepoint.com/:x:/g/personal/neal_barshes_va_gov/ET6QmP7q2EhNgUnzmBfik5kB5QQhS9TTqMkWnsGOlgbreg?e=1E1lkR).  
@@ -21,6 +21,30 @@ This workflow applies to patients who are **currently admitted** to another inpa
 2. Complete the encounter information for the consult note, starting with _visit type_, Type of Visit = "**CONSULTATIONS-INPT**". Section name will typically be "**Mod MDM or 60+ min 99254**", or "**High MDM or 80+ min 99255**"
 3. Make a Service Connected choice: Yes/No. For vascular problems, always "No" for Agent Orange and Military Sexual Trauma.
 4. Add the on-call staff surgeon to the providers and designate him/her as "Primary".
+
+## Checklist for FOLLOW-UP visits on inpatient consults
+This workflow applies to patients who are **still admitted to another team** and whom we have **already seen as a consult** during this admission. The initial consult code is used once per admission. **Each later day that we see the patient needs its own note and its own encounter.**
+
+1. See the patient as often as their condition needs. Never add a visit just to code it.
+2. Start a new note by clicking on patient's location (to the right of name), select "New Encounter", then find and select "**HOU VAS INPT ENCS PRV**".
+3. Write the note using this [consult follow-up note template](https://nealbarshes-protocols.github.io/CPRSnoteTemplates/ConsultInpatient_FollowUp.md). Record **what changed**, **today's exam**, and **today's assessment and plan**. Don't copy forward yesterday's findings.
+4. Discuss the patient with the staff surgeon, name them in the note, and add them as **cosigner**. "Additional signer" does not count as supervision.
+5. Choose a **subsequent hospital care** code, not a consult code (table below).
+6. Make a Service Connected choice, based on the Veteran's listed service-connected conditions.
+7. Add the staff surgeon to the providers and designate them as "**Primary**".
+
+Use the row that fits the medical decision making **or** the staff surgeon's own total time that day. The note has to support the code.
+
+| Code | Medical decision making | or time | Examples (the whole note decides) |
+| --- | --- | --- | --- |
+| **99231** | straightforward or low | 25+ min | One stable problem, little to review, no change in plan |
+| **99232** | moderate | 35+ min | Wound or ischemia not improving, **and** a prescription drug managed or an operation being decided |
+| **99233** | high | 50+ min | Limb or life threatened today, **and** a high-risk decision, such as emergency major surgery |
+| **99024** | any | any | Routine care after our own operation, within its global period |
+
+**One visit code per patient per day** for our whole team. Reviewing the chart without seeing the patient is not a visit.
+
+**After one of our operations:** visits related to an operation with a 90-day global period are 99024. Most leg angioplasty and stent procedures have a 0-day global period, so visits from the next day on use 99231 to 99233. If the visit is for an unrelated problem, say so in the note.
 
 ## Patients having an operation outside of elective OR hours
 Block time is 7:30/8:30(Wednesdays) to 3:30pm Monday through Friday. To add on cases for the **same** or **next day**, first call the OR front desk if late afternoon M-F to see if the charge nurse and on-call anesthesiologist are still there. Next, fill out a **paper slip** for the add-on case. 
