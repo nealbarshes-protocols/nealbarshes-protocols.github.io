@@ -1,3 +1,8 @@
+---
+title: "Varithena in SACC D"
+nav_exclude: true
+---
+
 This protocol describes a procedure that is typically clinic-based: clean (not sterile) and with local anesthesia (±ORAL anxiolytic taken by the patient before the procedure). Surgical tech + two nurses and no anesthesiologist / CRNA needed (if posted local anesthesia only) vs. CRNA + one nurse.
 
 
@@ -19,7 +24,7 @@ This protocol describes a procedure that is typically clinic-based: clean (not s
 15. 6" Coban or ACE
 16. 2 "pool noodles" (foam cushions that come with Varithena kit)
 17. marking pen
-18. 
+{: .checklist}
 
 ## Positioning and preparation
 1. Supine position.
@@ -49,3 +54,5 @@ OCL requirements | goal:
 1. No type & screen
 2. No OCL H&P
 3. No IV needed --> no anesthesia --> no pre-op anesthesia clinic
+
+<script src="{{ '/assets/js/checklist.js' | relative_url }}" defer></script>

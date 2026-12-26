@@ -1,3 +1,8 @@
+---
+title: "Carotid pre-op checklist: CEA or TCAR"
+nav_exclude: true
+---
+
 ## CEA OR TCAR
 
 
